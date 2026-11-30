@@ -1,5 +1,7 @@
 # Installation guide
 
+Maintained by **Rajveer Jaiswal** ([`@rajveerjaiswal900-max`](https://github.com/rajveerjaiswal900-max)).
+
 For the multi-agent installer, see [Install A-to-Z Claude Skills in Other AI Agents](INSTALL-OTHER-AGENTS.md). The guide below covers manual installation and selected Claude Code resources.
 
 This guide covers selective installation. The collection is large; do not copy every folder into your Claude configuration.
@@ -81,7 +83,7 @@ Before enabling a skill, agent, command, hook, or MCP configuration:
 5. Back up your existing Claude configuration before changing it.
 6. Never paste real API keys or access tokens into repository files.
 
-This repository is a collection of resources, not an installer. Copying a file does not install its external dependencies or grant access to third-party services.
+This repository includes a resource collection and a file-copy installer. Copying a skill does not install its external dependencies or grant access to third-party services.
 
 ## Android / Termux note
 
