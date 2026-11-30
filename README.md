@@ -118,6 +118,8 @@ See the [multi-agent installation guide](docs/INSTALL-OTHER-AGENTS.md) for Windo
 
 ## Documentation
 
+- **[Creator and authorship](AUTHORS.md)**
+- **[Citation metadata](CITATION.cff)**
 - **[Detailed skill catalogue](skills_export/README.md)**
 - **[Installation guide](docs/INSTALLATION.md)**
 - **[Install in other AI agents](docs/INSTALL-OTHER-AGENTS.md)**
