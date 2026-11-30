@@ -1,5 +1,7 @@
 # Installation guide
 
+For the multi-agent installer, see [Install A-to-Z Claude Skills in Other AI Agents](INSTALL-OTHER-AGENTS.md). The guide below covers manual installation and selected Claude Code resources.
+
 This guide covers selective installation. The collection is large; do not copy every folder into your Claude configuration.
 
 ## 1. Clone the repository
