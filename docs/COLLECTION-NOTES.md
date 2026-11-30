@@ -1,4 +1,6 @@
-# Collection notes and limitations
+# A-to-Z Claude — Collection notes and limitations
+
+This is the official A-to-Z Claude distribution maintained by @rajveerjaiswal900-max. The maintainer curates the aggregate index, package layout, installer, branding, and documentation. Individual bundled components may originate from upstream projects and contributors; their authorship notices and license terms remain applicable. A-to-Z Claude is an independent distribution and is not an official product of the AI providers whose tools may be used with these skills.
 
 ## Snapshot summary
 
@@ -30,7 +32,7 @@ The 518 translated documentation copies are not included in the 559-skill total.
 - `examples/` — example workflows and skills.
 - `plugins/` — plugin skills grouped by source or plugin identifier.
 - `uploaded/` — the uploaded Taste skill collection.
-- `ECC/` — engineering-focused skills plus agents, commands, rules, hooks, workflows, MCP examples, schemas, manifests, and docs.
+- `ECC/` — displayed in the A-to-Z Claude catalogue as the Engineering Toolkit; contains upstream engineering skills, agents, commands, rules, hooks, workflows, MCP examples, schemas, manifests, and docs. The ECC path and upstream identifiers are retained for compatibility and attribution.
 
 ## Deduplication
 
