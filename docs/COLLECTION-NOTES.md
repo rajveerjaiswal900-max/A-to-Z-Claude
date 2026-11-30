@@ -1,6 +1,6 @@
 # A-to-Z Claude — Collection notes and limitations
 
-This is the official A-to-Z Claude distribution maintained by @rajveerjaiswal900-max. The maintainer curates the aggregate index, package layout, installer, branding, and documentation. Individual bundled components may originate from upstream projects and contributors; their authorship notices and license terms remain applicable. A-to-Z Claude is an independent distribution and is not an official product of the AI providers whose tools may be used with these skills.
+A-to-Z Claude is created and maintained by **Rajveer Jaiswal** (@rajveerjaiswal900-max). He owns the project identity, design, organization, catalogue, packaging, installer, and documentation. Any third-party components, if included, retain their own authorship and license obligations. The project is independent and is not an official product of the AI providers whose tools may be used with these skills.
 
 ## Snapshot summary
 
