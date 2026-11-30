@@ -1,8 +1,10 @@
-# Skills Collection
+# A-to-Z Claude — Skills Collection
 
-A single bundle of **559 Claude skills** plus agents, commands, rules, hooks and config files, collected from several sources and de-duplicated. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
+The A-to-Z Claude catalogue indexes **559 skills** plus agents, commands, rules, hooks, and configuration files. The repository owner maintains this collection's catalogue, packaging, installation tooling, branding, and documentation. Some included materials originate from upstream projects and contributors; their original notices, authorship, and license terms remain applicable. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
 
 ## What is inside
+
+> **A-to-Z Claude distribution:** This index is maintained as part of the official A-to-Z Claude bundle. The ECC directory name and upstream identifiers remain in place for path compatibility and source attribution. The display name used in A-to-Z Claude guides is **Engineering Toolkit**. See [the collection overview](ECC/A-TO-Z-CLAUDE-OVERVIEW.md) and [distribution notice](../A-TO-Z-CLAUDE-DISTRIBUTION.md).
 
 | Folder | What it is | Skills |
 |---|---|---|
@@ -10,10 +12,10 @@ A single bundle of **559 Claude skills** plus agents, commands, rules, hooks and
 | `examples/` | Example skills (examples/) | 35 |
 | `plugins/` | Plugin skills (plugins/) | 210 |
 | `uploaded/` | Uploaded skill (uploaded/) | 1 |
-| `ECC/skills/` | ECC skills (ECC/skills/) | 305 |
-| `ECC/agents/` | Sub-agent definitions | 72 files |
-| `ECC/commands/` | Slash-command prompt files | 99 files |
-| `ECC/rules/` | Coding rules / guidelines | 121 files |
+| `ECC/skills/` | Engineering Toolkit skills (upstream ECC source folder) | 305 |
+| `ECC/agents/` | Engineering Toolkit specialist agents | 72 files |
+| `ECC/commands/` | Engineering Toolkit slash-command prompts | 99 files |
+| `ECC/rules/` | Engineering Toolkit coding standards | 121 files |
 | `ECC/hooks/`, `ECC/config/`, `ECC/manifests/`, `ECC/schemas/`, `ECC/mcp-configs/`, `ECC/contexts/`, `ECC/workflows/` | Hooks, JSON/YAML config, MCP configs, schemas | - |
 | `ECC/docs/` | Translated docs (ja-JP, zh-CN, tr, es, ko-KR, zh-TW); contains 518 translated `SKILL.md` copies that are not listed below | - |
 | `DUPLICATES_REMOVED.tsv` | Files removed because they were byte-identical to another file, with the path of the copy that was kept | - |
@@ -39,7 +41,7 @@ Zip one skill folder so that `SKILL.md` is inside the folder, then upload it in 
 ### Claude API / Agent SDK
 Upload or reference the skill folder through the Skills feature in the API docs (https://docs.claude.com).
 
-### Agents, commands and rules (ECC)
+### Agents, commands and rules (Engineering Toolkit / ECC source)
 ```bash
 cp ECC/agents/*.md   ~/.claude/agents/      # sub-agents, call by name or let Claude delegate
 cp ECC/commands/*.md ~/.claude/commands/    # use as /command-name
