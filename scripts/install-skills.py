@@ -142,7 +142,13 @@ def copy_skill(source_dir: Path, destination: Path, overwrite: bool) -> bool:
         base = Path(current)
         return [name for name in names if (base / name).is_symlink()]
 
-    shutil.copytree(source_dir, destination, ignore=ignore_symlinks)
+    try:
+        shutil.copytree(source_dir, destination, ignore=ignore_symlinks)
+    except (OSError, shutil.Error):
+        # Do not leave a partial skill directory that a later run would skip.
+        if destination.exists() and not destination.is_symlink():
+            shutil.rmtree(destination, ignore_errors=True)
+        raise
     return True
 
 def destination_for(agent: str, scope: str, project_dir: Path) -> Path:
