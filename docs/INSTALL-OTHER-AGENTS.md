@@ -92,7 +92,7 @@ Run python scripts/install-skills.py --list-agents to display supported paths.
 - Keeps the first copy when different source folders resolve to the same ID; duplicate IDs are reported and skipped rather than silently merged.
 - Copies the complete skill directory, including supporting files and subdirectories.
 - Skips an already-existing destination by default. Use --overwrite only when you intentionally want to replace existing copies.
-- Writes an A-to-Z Claude distribution notice in the destination skills folder.
+- Writes an A-to-Z Claude distribution notice beside the destination skills folder, keeping it outside agent skill discovery.
 - Does not execute skill scripts, install dependencies, configure MCP servers, or change agent permissions.
 
 ## Supported destinations
@@ -119,7 +119,8 @@ A-to-Z Claude is the official distribution point for this repository's curated b
 ## Product documentation
 
 - Claude Agent Skills: https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview
-- OpenAI Codex installation and skill locations: https://developers.openai.com/api/reference/cli
+- OpenAI Codex skill locations and setup: https://learn.chatgpt.com/docs/build-skills
+- OpenAI Codex CLI installation and reference: https://developers.openai.com/api/reference/cli
 - OpenAI Agent Skills: https://developers.openai.com/api/docs/guides/tools-skills
 - Cursor Skills: https://cursor.com/help/customization/skills
 - Gemini CLI Skills: https://geminicli.com/docs/cli/using-agent-skills/
