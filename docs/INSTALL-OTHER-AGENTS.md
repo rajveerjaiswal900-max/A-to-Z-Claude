@@ -1,6 +1,6 @@
 # Install A-to-Z Claude Skills in Other AI Agents
 
-A-to-Z Claude contains 559 indexed skill folders in the five collection roots. The installer copies complete skill directories, including supporting references, assets, and scripts, to the selected AI agent's skill directory.
+A-to-Z Claude contains 559 indexed skill folders in the five collection roots. The installer copies complete portable Agent Skills directories, including supporting references, assets, and scripts, to the selected AI agent's skill directory. It does not convert the separate ECC agent definitions, slash commands, rules, hooks, or MCP configurations into each product's proprietary format.
 
 ## Quick start
 
@@ -112,7 +112,7 @@ Paths and feature availability vary by application version, operating system, an
 
 Skills are instructions an AI agent may follow. A skill can include scripts, dependencies, external-service calls, or prompt-injection content. Inspect the complete skill folder before enabling it. The installer copies files only; it does not execute bundled scripts or audit whether a skill is safe.
 
-A-to-Z Claude is the official distribution point for this repository's curated bundle. The repository owner maintains its package, index, installer, branding, and documentation. Some bundled components originate from upstream projects and contributors; their existing authorship, attribution, and license terms remain applicable. This is not an official Anthropic, OpenAI, Google, Microsoft, Cursor, Windsurf, or OpenCode product.
+A-to-Z Claude is the official distribution point for this repository's curated bundle, maintained by @rajveerjaiswal900-max. The repository maintainer manages its package, index, installer, branding, and documentation. Some bundled components originate from upstream projects and contributors; their existing authorship, attribution, and license terms remain applicable. This is not an official Anthropic, OpenAI, Google, Microsoft, Cursor, Windsurf, or OpenCode product.
 
 ## Product documentation
 
@@ -123,4 +123,4 @@ A-to-Z Claude is the official distribution point for this repository's curated b
 - Gemini CLI Skills: https://geminicli.com/docs/cli/using-agent-skills/
 - GitHub Copilot Skills: https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills
 - OpenCode Skills: https://opencode.ai/docs/skills
-- Windsurf: check the current Skills documentation in the Windsurf product site for the installed version.
+- Windsurf: the installer uses the commonly documented user and workspace skill folders; verify the current Skills documentation in the Windsurf product site for the installed version.
