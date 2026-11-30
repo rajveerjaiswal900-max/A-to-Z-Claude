@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Install A-to-Z Claude Agent Skills into supported AI coding assistants.
 
+Created and maintained by Rajveer Jaiswal (@rajveerjaiswal900-max).
+
 This installer copies skill folders only. It does not execute skill scripts,
 install third-party dependencies, configure MCP servers, or install agent apps.
 Python 3.9+; standard library only.
@@ -67,6 +69,8 @@ UNIVERSAL_TARGETS = {
 }
 NOTICE_NAME = "A-TO-Z-CLAUDE-DISTRIBUTION.md"
 NOTICE_TEXT = """# A-to-Z Claude — Installed Collection Notice
+
+Created and maintained by Rajveer Jaiswal (@rajveerjaiswal900-max).
 
 These skill folders were installed from the official A-to-Z Claude distribution:
 {repo_url}
@@ -215,11 +219,13 @@ def main() -> int:
 
     total_installed = 0
     total_skipped = 0
+    total_failed = 0
     for agent in selected_agents:
         skill_root = destination_for(agent, args.scope, project_dir)
         print("\n{} -> {}".format(agent, skill_root))
         installed = 0
         skipped = 0
+        failed = 0
         for source, folder, skill_id in unique:
             target = skill_root / skill_id
             if target.exists() and not args.overwrite:
@@ -234,16 +240,21 @@ def main() -> int:
                 print("  Installed: {}".format(skill_id))
                 installed += 1
             except (OSError, shutil.Error) as exc:
-                skipped += 1
+                failed += 1
                 print("  Failed: {} ({})".format(skill_id, exc), file=sys.stderr)
 
         notice = skill_root / NOTICE_NAME
         if not args.dry_run and not notice.exists():
-            skill_root.mkdir(parents=True, exist_ok=True)
-            notice.write_text(NOTICE_TEXT.format(repo_url=REPO_URL), encoding="utf-8")
-        print("  Result: {} installed, {} skipped".format(installed, skipped))
+            try:
+                skill_root.mkdir(parents=True, exist_ok=True)
+                notice.write_text(NOTICE_TEXT.format(repo_url=REPO_URL), encoding="utf-8")
+            except OSError as exc:
+                failed += 1
+                print("  Failed to write distribution notice: {}".format(exc), file=sys.stderr)
+        print("  Result: {} installed, {} skipped, {} failed".format(installed, skipped, failed))
         total_installed += installed
         total_skipped += skipped
+        total_failed += failed
 
     print("\nA-to-Z Claude installer summary")
     print("Skill folders discovered: {}".format(discovered_count))
@@ -252,10 +263,11 @@ def main() -> int:
     print("Duplicate IDs skipped during selection: {}".format(duplicates))
     print("Agent targets: {}".format(", ".join(selected_agents)))
     print("Total installed/planned: {}".format(total_installed))
-    print("Total skipped/failed: {}".format(total_skipped))
+    print("Total skipped (already present): {}".format(total_skipped))
+    print("Total failures: {}".format(total_failed))
     print("Dry run only: no files were copied." if args.dry_run else
           "Review each installed SKILL.md and its scripts before use.")
-    return 0
+    return 1 if total_failed else 0
 
 if __name__ == "__main__":
     raise SystemExit(main())
