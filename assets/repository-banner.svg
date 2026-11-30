@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="720" viewBox="0 0 1600 720" role="img" aria-labelledby="title desc">
+  <title id="title">A to Z Claude</title>
+  <desc id="desc">A dark, futuristic banner for a collection of Claude skills, agents, commands, and developer workflows.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080B18"/>
+      <stop offset=".52" stop-color="#11152C"/>
+      <stop offset="1" stop-color="#17102B"/>
+    </linearGradient>
+    <radialGradient id="glowA">
+      <stop offset="0" stop-color="#6D5DFB" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#6D5DFB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB">
+      <stop offset="0" stop-color="#19C7D5" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#19C7D5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A99CFF"/>
+      <stop offset="1" stop-color="#6E63F6"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8CEAF1"/>
+      <stop offset="1" stop-color="#42BFD1"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".025"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#A9B2E8" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#02040D" flood-opacity=".42"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="720" rx="34" fill="url(#bg)"/>
+  <rect width="1600" height="720" rx="34" fill="url(#grid)"/>
+  <ellipse cx="420" cy="300" rx="440" ry="300" fill="url(#glowA)" filter="url(#blur)"/>
+  <ellipse cx="1320" cy="400" rx="360" ry="300" fill="url(#glowB)" filter="url(#blur)"/>
+
+  <g opacity=".34" fill="none" stroke-width="1.5">
+    <path d="M880 105C1040 105 1030 220 1180 220S1360 145 1510 145" stroke="#8C80FF"/>
+    <path d="M850 540C1010 540 1040 430 1180 430S1370 555 1535 555" stroke="#54D6E0"/>
+    <path d="M1010 80V635" stroke="#A9B2E8" stroke-opacity=".22" stroke-dasharray="4 12"/>
+  </g>
+  <g fill="#B9B2FF">
+    <circle cx="1180" cy="220" r="5"/><circle cx="1510" cy="145" r="4"/>
+    <circle cx="1180" cy="430" r="5" fill="#64DDE5"/><circle cx="1535" cy="555" r="4" fill="#64DDE5"/>
+  </g>
+
+  <g transform="translate(112 112)">
+    <rect x="0" y="0" width="310" height="46" rx="23" fill="#8E82FF" fill-opacity=".13" stroke="#A99CFF" stroke-opacity=".40"/>
+    <circle cx="24" cy="23" r="5" fill="#8CEAF1"/>
+    <text x="43" y="29" fill="#D8D6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3">THE CLAUDE WORKFLOW LIBRARY</text>
+  </g>
+
+  <g transform="translate(108 218)">
+    <text x="0" y="112" fill="#F6F7FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="116" font-weight="850" letter-spacing="-5">A TO Z</text>
+    <text x="4" y="224" fill="url(#violet)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="104" font-weight="850" letter-spacing="7">CLAUDE</text>
+    <rect x="6" y="260" width="116" height="6" rx="3" fill="url(#cyan)"/>
+    <text x="6" y="315" fill="#D1D5EE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="500">Skills, agents, commands &amp; developer workflows</text>
+    <text x="6" y="356" fill="#8D96B9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" letter-spacing="1.1">DISCOVER  ·  SELECT  ·  INSTALL  ·  BUILD</text>
+  </g>
+
+  <g transform="translate(1000 170)" filter="url(#shadow)">
+    <rect x="0" y="0" width="450" height="116" rx="22" fill="url(#card)" stroke="#B8B7FF" stroke-opacity=".28"/>
+    <rect x="24" y="25" width="64" height="64" rx="18" fill="#8C7DFF" fill-opacity=".18" stroke="#A99CFF" stroke-opacity=".55"/>
+    <path d="M42 69L55 41L69 69M48 59H63" fill="none" stroke="#D8D3FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="112" y="52" fill="#F5F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="750">559 SKILLS</text>
+    <text x="112" y="82" fill="#9EA7C7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Curated across five collections</text>
+
+    <rect x="28" y="142" width="394" height="104" rx="22" fill="url(#card)" stroke="#7CDDE4" stroke-opacity=".25"/>
+    <rect x="52" y="164" width="58" height="58" rx="16" fill="#31C8D4" fill-opacity=".13" stroke="#66D8E1" stroke-opacity=".45"/>
+    <circle cx="81" cy="184" r="9" fill="none" stroke="#A5F1F3" stroke-width="3"/>
+    <path d="M64 211C66 197 96 197 98 211" fill="none" stroke="#A5F1F3" stroke-width="3" stroke-linecap="round"/>
+    <text x="132" y="188" fill="#F5F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="750">72 AGENTS</text>
+    <text x="132" y="216" fill="#9EA7C7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Specialist task definitions</text>
+
+    <rect x="65" y="274" width="385" height="104" rx="22" fill="url(#card)" stroke="#B8B7FF" stroke-opacity=".25"/>
+    <rect x="89" y="296" width="58" height="58" rx="16" fill="#8C7DFF" fill-opacity=".13" stroke="#A99CFF" stroke-opacity=".45"/>
+    <path d="M105 314H131M105 325H131M105 336H122" stroke="#D9D5FF" stroke-width="3" stroke-linecap="round"/>
+    <text x="169" y="320" fill="#F5F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="750">99 COMMANDS</text>
+    <text x="169" y="348" fill="#9EA7C7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Plus 121 coding rules</text>
+  </g>
+
+  <g transform="translate(112 644)">
+    <text x="0" y="0" fill="#747D9F" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="2">A COMMUNITY-ASSEMBLED REFERENCE COLLECTION</text>
+  </g>
+  <rect x="1" y="1" width="1598" height="718" rx="34" fill="none" stroke="#B8C1F2" stroke-opacity=".17" stroke-width="2"/>
+</svg>
