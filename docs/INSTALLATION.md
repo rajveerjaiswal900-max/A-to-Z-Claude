@@ -52,7 +52,7 @@ Choose the rule that matches your stack or project:
 
 ```bash
 mkdir -p ~/.claude/rules
-cp skills_export/ECC/rules/node.md ~/.claude/rules/
+cp skills_export/ECC/rules/common/coding-style.md ~/.claude/rules/
 ```
 
 Review the rule first. Some rules are specific to a language, framework, or development setup.
