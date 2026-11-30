@@ -182,6 +182,7 @@ def main() -> int:
     repo_root = Path(__file__).resolve().parent.parent
     sources = list(SOURCE_ORDER) if args.source == "all" else [args.source]
     candidates = get_skill_candidates(repo_root, sources)
+    discovered_count = len(candidates)
     if not candidates:
         print("No skills found. Run this installer from a complete A-to-Z Claude checkout.")
         return 1
@@ -245,7 +246,8 @@ def main() -> int:
         total_skipped += skipped
 
     print("\nA-to-Z Claude installer summary")
-    print("Skills discovered: {}".format(len(candidates)))
+    print("Skill folders discovered: {}".format(discovered_count))
+    print("Skill folders selected: {}".format(len(candidates)))
     print("Unique skill IDs: {}".format(len(unique)))
     print("Duplicate IDs skipped during selection: {}".format(duplicates))
     print("Agent targets: {}".format(", ".join(selected_agents)))
