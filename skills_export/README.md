@@ -1,6 +1,6 @@
 # A-to-Z Claude — Skills Collection
 
-The A-to-Z Claude catalogue indexes **559 skills** plus agents, commands, rules, hooks, and configuration files. The repository owner maintains this collection's catalogue, packaging, installation tooling, branding, and documentation. Some included materials originate from upstream projects and contributors; their original notices, authorship, and license terms remain applicable. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
+The A-to-Z Claude catalogue indexes **559 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
 
 ## What is inside
 
