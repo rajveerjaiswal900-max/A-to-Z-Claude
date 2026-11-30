@@ -1,5 +1,7 @@
 # Install A-to-Z Claude Skills in Other AI Agents
 
+Created and maintained by **Rajveer Jaiswal** ([`@rajveerjaiswal900-max`](https://github.com/rajveerjaiswal900-max)).
+
 A-to-Z Claude contains 559 indexed skill folders in the five collection roots. The installer copies complete portable Agent Skills directories, including supporting references, assets, and scripts, to the selected AI agent's skill directory. It does not convert the separate ECC agent definitions, slash commands, rules, hooks, or MCP configurations into each product's proprietary format.
 
 ## Quick start
