@@ -1,1 +1,124 @@
+<div align="center">
+  <img src="assets/repository-banner.svg" alt="A to Z Claude — Claude skills and workflow library" width="100%">
+  <p><strong>A practical, searchable collection of Claude skills and developer workflows.</strong></p>
+  <p>559 skills · 72 agent definitions · 99 slash commands · 121 coding rules</p>
+  <p>
+    <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/stargazers"><img src="https://img.shields.io/github/stars/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github&label=STARS" alt="GitHub stars"></a>
+    <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/network/members"><img src="https://img.shields.io/github/forks/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=git&label=FORKS" alt="GitHub forks"></a>
+    <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/commits/main"><img src="https://img.shields.io/github/last-commit/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github" alt="Last commit"></a>
+    <img src="https://img.shields.io/badge/Claude-Skills-7C6CF2?style=for-the-badge" alt="Claude skills">
+    <img src="https://img.shields.io/badge/Collection-559%20skills-16A085?style=for-the-badge" alt="559 skills">
+  </p>
+</div>
+
 # A-to-Z-Claude
+
+**A curated, de-duplicated library of 559 Claude skills, plus agents, slash commands, coding rules, hooks, workflows, and configuration examples.**
+
+This repository brings together skill collections from several sources in one browsable export. It is designed to help you discover useful workflows, inspect how they work, and selectively install the pieces that fit your Claude setup.
+
+> **Important:** This is a community-assembled collection/export, not an official Anthropic product or endorsement. Review each skill and its source terms before using or redistributing it.
+
+## What's included
+
+| Collection | Count | Location |
+|---|---:|---|
+| Built-in / public skills | 8 | `skills_export/public/` |
+| Example skills | 35 | `skills_export/examples/` |
+| Plugin skills | 210 | `skills_export/plugins/` |
+| Uploaded collection | 1 | `skills_export/uploaded/` |
+| ECC skills | 305 | `skills_export/ECC/skills/` |
+| **Total skills** | **559** | `skills_export/` |
+| Agent definitions | 72 files | `skills_export/ECC/agents/` |
+| Slash-command prompts | 99 files | `skills_export/ECC/commands/` |
+| Coding rules / guidelines | 121 files | `skills_export/ECC/rules/` |
+
+The ECC export also includes configuration, hooks, workflows, MCP configuration examples, schemas, manifests, contexts, documentation, and supporting scripts.
+
+For the detailed catalogue and the original collection notes, see **[skills_export/README.md](skills_export/README.md)**.
+
+## Browse the repository
+
+| Folder / file | Purpose |
+|---|---|
+| `skills_export/public/` | General-purpose skills such as document, PDF, spreadsheet, and frontend guidance |
+| `skills_export/examples/` | Example workflows and reference skills |
+| `skills_export/plugins/` | Plugin-provided skills, grouped by source |
+| `skills_export/uploaded/` | The uploaded Taste skill collection |
+| `skills_export/ECC/skills/` | Engineering-focused skills |
+| `skills_export/ECC/agents/` | Specialist sub-agent definitions |
+| `skills_export/ECC/commands/` | Slash-command prompt files |
+| `skills_export/ECC/rules/` | Coding standards and project guidance |
+| `skills_export/ECC/hooks/` | Hook examples and automation configuration |
+| `skills_export/ECC/mcp-configs/` | MCP configuration examples |
+| `skills_export/ECC/workflows/` | Workflow utilities and automation examples |
+| `skills_export/DUPLICATES_REMOVED.tsv` | Record of byte-identical files removed during collection |
+| `skills_export/IMAGES_REMOVED.txt` | List of raster images omitted from the export |
+
+## Quick start
+
+### 1. Get the repository
+
+```bash
+git clone https://github.com/rajveerjaiswal900-max/A-to-Z-Claude.git
+cd A-to-Z-Claude
+```
+
+### 2. Install one skill in Claude Code
+
+Start with one skill rather than copying the entire collection. For example, to install the public frontend-design skill for your user account:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills_export/public/frontend-design ~/.claude/skills/frontend-design
+```
+
+The installed folder should contain `SKILL.md` at its top level. Restart Claude Code after adding the skill, then ask for the task it describes or refer to the skill by name.
+
+### 3. Add ECC agents or commands selectively
+
+Examples:
+
+```bash
+# One specialist agent
+mkdir -p ~/.claude/agents
+cp skills_export/ECC/agents/code-reviewer.md ~/.claude/agents/
+
+# One slash command
+mkdir -p ~/.claude/commands
+cp skills_export/ECC/commands/build-fix.md ~/.claude/commands/
+```
+
+For more detailed guidance, see **[Installation guide](docs/INSTALLATION.md)**.
+
+## Before installing a skill
+
+- **Read its `SKILL.md` first.** Check what it does, when it activates, and whether it runs scripts or calls external tools.
+- **Check dependencies.** Some skills require a connector, command-line utility, API access, or a particular application.
+- **Review configuration carefully.** Merge MCP and settings examples deliberately; do not overwrite your existing configuration blindly.
+- **Install selectively.** Start with a few relevant skills and add more only when needed.
+- **Protect secrets.** Never commit API keys, access tokens, passwords, or private environment files.
+- **Check compatibility.** Some folders under `plugins/` use a colon (`:`) in their names. Windows does not support colons in ordinary folder names; select a compatible folder or rename it carefully before extracting on Windows.
+
+## Known collection notes
+
+- The skills total is based on the collection index. The 518 translated `SKILL.md` copies inside `ECC/docs/` are documentation copies and are **not** counted as additional skills.
+- Byte-identical duplicates were removed; the kept-file mapping is recorded in `DUPLICATES_REMOVED.tsv`.
+- Some upstream PNG, JPG, GIF, WEBP, and ICO assets were omitted to reduce export size. Their paths are listed in `IMAGES_REMOVED.txt`; related text and scripts may still be present.
+- This repository does not currently provide one blanket top-level license for every bundled source. Review the original project license and notices for the material you use.
+
+## Documentation
+
+- **[Detailed skill catalogue](skills_export/README.md)**
+- **[Installation guide](docs/INSTALLATION.md)**
+- **[Collection notes and limitations](docs/COLLECTION-NOTES.md)**
+
+## Contributions
+
+Improvements to the catalogue, installation notes, and collection metadata are welcome. When proposing changes, preserve upstream attribution and licensing notices, avoid adding secrets, and explain the source of newly added material.
+
+---
+
+<div align="center">
+  <sub>Organized for discovery. Install only what you need. Review before you run.</sub>
+</div>
