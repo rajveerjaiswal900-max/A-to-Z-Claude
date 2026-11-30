@@ -129,7 +129,7 @@ def get_skill_candidates(repo_root: Path, selected_sources: Sequence[str]) -> Li
     return candidates
 
 def copy_skill(source_dir: Path, destination: Path, overwrite: bool) -> bool:
-    if destination.exists():
+    if destination.exists() or destination.is_symlink():
         if not overwrite:
             return False
         if destination.is_symlink() or destination.is_file():
@@ -249,10 +249,12 @@ def main() -> int:
                 failed += 1
                 print("  Failed: {} ({})".format(skill_id, exc), file=sys.stderr)
 
-        notice = skill_root / NOTICE_NAME
+        # Keep the notice beside the skills directory so agents that support
+        # root-level Markdown skills do not mistake it for an installable skill.
+        notice = skill_root.parent / NOTICE_NAME
         if not args.dry_run and not notice.exists():
             try:
-                skill_root.mkdir(parents=True, exist_ok=True)
+                notice.parent.mkdir(parents=True, exist_ok=True)
                 notice.write_text(NOTICE_TEXT.format(repo_url=REPO_URL), encoding="utf-8")
             except OSError as exc:
                 failed += 1
