@@ -15,9 +15,9 @@
 
 **A curated, de-duplicated library of 559 Claude skills, plus agents, slash commands, coding rules, hooks, workflows, and configuration examples.**
 
-This repository brings together skill collections from several sources in one browsable export. It is designed to help you discover useful workflows, inspect how they work, and selectively install the pieces that fit your Claude setup.
+This repository is the official A-to-Z Claude distribution maintained by the repository owner. It brings together a searchable collection of skills and developer workflows, along with A-to-Z Claude's catalogue, repository branding, installation tooling, and documentation.
 
-> **Important:** This is a community-assembled collection/export, not an official Anthropic product or endorsement. Review each skill and its source terms before using or redistributing it.
+> **Distribution notice:** Download the maintained A-to-Z Claude bundle from this GitHub repository rather than unofficial mirrors. This is an independent distribution—not an official Anthropic, OpenAI, Google, Microsoft, Cursor, Windsurf, or OpenCode product. The bundle includes materials from upstream projects and contributors; original authorship notices and license terms remain applicable. See the [Official Distribution & Safety Notice](A-TO-Z-CLAUDE-DISTRIBUTION.md).
 
 ## What's included
 
@@ -91,6 +91,15 @@ cp skills_export/ECC/commands/build-fix.md ~/.claude/commands/
 
 For more detailed guidance, see **[Installation guide](docs/INSTALLATION.md)**.
 
+### 3. Install across other AI coding agents
+
+A-to-Z Claude includes a cross-platform installer for Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, and OpenCode. Preview first, then install:
+
+    python scripts/install-skills.py --agent codex --scope user --dry-run
+    python scripts/install-skills.py --agent codex --scope user
+
+See the [multi-agent installation guide](docs/INSTALL-OTHER-AGENTS.md) for Windows, Termux, project-level installs, supported destinations, and source filters.
+
 ## Before installing a skill
 
 - **Read its `SKILL.md` first.** Check what it does, when it activates, and whether it runs scripts or calls external tools.
@@ -111,6 +120,8 @@ For more detailed guidance, see **[Installation guide](docs/INSTALLATION.md)**.
 
 - **[Detailed skill catalogue](skills_export/README.md)**
 - **[Installation guide](docs/INSTALLATION.md)**
+- **[Install in other AI agents](docs/INSTALL-OTHER-AGENTS.md)**
+- **[Official distribution & safety notice](A-TO-Z-CLAUDE-DISTRIBUTION.md)**
 - **[Collection notes and limitations](docs/COLLECTION-NOTES.md)**
 
 ## Contributions
