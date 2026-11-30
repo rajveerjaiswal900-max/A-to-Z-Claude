@@ -1,10 +1,10 @@
-# Official A-to-Z Claude Distribution
+# A-to-Z Claude — Creator & Official Distribution Notice
 
 Repository: https://github.com/rajveerjaiswal900-max/A-to-Z-Claude
 
-Maintainer: @rajveerjaiswal900-max
+Creator and Maintainer: **Rajveer Jaiswal** (@rajveerjaiswal900-max)
 
-This GitHub repository is the official distribution point for the A-to-Z Claude collection maintained by the repository owner. Use this repository to obtain the maintained package, catalogue, installer, and documentation. Avoid unofficial mirrors or repackaged copies when you need the current A-to-Z Claude distribution.
+A-to-Z Claude is a project created and maintained by **Rajveer Jaiswal** (@rajveerjaiswal900-max). This repository is his official project distribution point for its catalogue, branding, installer, packaging, and documentation.
 
 ## What A-to-Z Claude maintains
 
