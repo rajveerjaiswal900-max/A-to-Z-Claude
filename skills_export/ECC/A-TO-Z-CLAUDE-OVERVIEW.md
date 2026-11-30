@@ -2,6 +2,8 @@
 
 This directory is presented in the A-to-Z Claude catalogue as the Engineering Toolkit collection.
 
+The A-to-Z Claude catalogue presentation and aggregate distribution are created and maintained by **Rajveer Jaiswal** ([@rajveerjaiswal900-max](https://github.com/rajveerjaiswal900-max)). This project-level credit does not replace the original authorship, notices, or licenses of the upstream ECC materials in this directory.
+
 It contains engineering-focused skills, specialist agents, slash-command prompts, coding rules, hooks, workflows, MCP examples, schemas, manifests, documentation, and supporting utilities.
 
 ## Resource map
