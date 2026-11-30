@@ -92,7 +92,7 @@ Run python scripts/install-skills.py --list-agents to display supported paths.
 - Keeps the first copy when different source folders resolve to the same ID; duplicate IDs are reported and skipped rather than silently merged.
 - Copies the complete skill directory, including supporting files and subdirectories.
 - Skips an already-existing destination by default. Use --overwrite only when you intentionally want to replace existing copies.
-- Writes an A-to-Z Claude distribution notice beside the destination skills folder, keeping it outside agent skill discovery.
+- Writes an A-to-Z Claude distribution notice beside the destination skills folder, keeping it outside agent skill discovery; it also migrates the exact notice created by older installer versions.
 - Does not execute skill scripts, install dependencies, configure MCP servers, or change agent permissions.
 
 ## Supported destinations
