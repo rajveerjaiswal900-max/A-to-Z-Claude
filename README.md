@@ -15,7 +15,7 @@
 
 **A curated, de-duplicated library of 559 Claude skills, plus agents, slash commands, coding rules, hooks, workflows, and configuration examples.**
 
-This repository is the official A-to-Z Claude distribution maintained by the repository owner. It brings together a searchable collection of skills and developer workflows, along with A-to-Z Claude's catalogue, repository branding, installation tooling, and documentation.
+This repository is the official A-to-Z Claude distribution maintained by @rajveerjaiswal900-max. It brings together a searchable collection of skills and developer workflows, along with A-to-Z Claude's catalogue, repository branding, installation tooling, and documentation.
 
 > **Distribution notice:** Download the maintained A-to-Z Claude bundle from this GitHub repository rather than unofficial mirrors. This is an independent distribution—not an official Anthropic, OpenAI, Google, Microsoft, Cursor, Windsurf, or OpenCode product. The bundle includes materials from upstream projects and contributors; original authorship notices and license terms remain applicable. See the [Official Distribution & Safety Notice](A-TO-Z-CLAUDE-DISTRIBUTION.md).
 
