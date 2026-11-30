@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/repository-banner.svg" alt="A to Z Claude — Claude skills and workflow library" width="100%">
+  <img src="assets/repository-banner.svg" alt="A-to-Z Claude — Claude skills and workflow library" width="100%">
   <p><strong>A practical, searchable collection of Claude skills and developer workflows.</strong></p>
   <p>559 skills · 72 agent definitions · 99 slash commands · 121 coding rules</p>
   <p>
@@ -11,7 +11,7 @@
   </p>
 </div>
 
-# A-to-Z-Claude
+# A-to-Z Claude
 
 **A curated, de-duplicated library of 559 Claude skills, plus agents, slash commands, coding rules, hooks, workflows, and configuration examples.**
 
@@ -91,7 +91,7 @@ cp skills_export/ECC/commands/build-fix.md ~/.claude/commands/
 
 For more detailed guidance, see **[Installation guide](docs/INSTALLATION.md)**.
 
-### 3. Install across other AI coding agents
+### 4. Install across other AI coding agents
 
 A-to-Z Claude includes a cross-platform installer for Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, and OpenCode. Preview first, then install:
 
