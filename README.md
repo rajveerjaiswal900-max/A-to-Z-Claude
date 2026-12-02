@@ -1,23 +1,25 @@
 <div align="center">
-  <img src="assets/repository-banner.svg" alt="A-to-Z Claude — Claude skills and workflow library" width="100%">
-  <p><strong>A practical, searchable collection of Claude skills and developer workflows.</strong></p>
-  <p>559 skills · 72 agent definitions · 99 slash commands · 121 coding rules</p>
+  <img src="assets/repository-banner.svg" alt="A-to-Z Claude — Universal AI skills and workflow library" width="100%">
+  <p><strong>A universal, searchable AI skills and workflow library for creative, business, and technical projects.</strong></p>
+  <p>560 skills · 72 agent definitions · 99 slash commands · 121 coding rules</p>
   <p>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/stargazers"><img src="https://img.shields.io/github/stars/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github&label=STARS" alt="GitHub stars"></a>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/network/members"><img src="https://img.shields.io/github/forks/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=git&label=FORKS" alt="GitHub forks"></a>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/commits/main"><img src="https://img.shields.io/github/last-commit/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github" alt="Last commit"></a>
-    <img src="https://img.shields.io/badge/Claude-Skills-7C6CF2?style=for-the-badge" alt="Claude skills">
-    <img src="https://img.shields.io/badge/Collection-559%20skills-16A085?style=for-the-badge" alt="559 skills">
+    <img src="https://img.shields.io/badge/Universal-AI%20Toolkit-7C6CF2?style=for-the-badge" alt="Universal AI toolkit">
+    <img src="https://img.shields.io/badge/Collection-560%20skills-16A085?style=for-the-badge" alt="560 skills">
   </p>
 </div>
 
 # A-to-Z Claude
 
-**A curated, de-duplicated library of 559 Claude skills, plus agents, slash commands, coding rules, hooks, workflows, and configuration examples.**
+**A curated, de-duplicated library of 560 AI skills and workflows, plus agents, slash commands, coding rules, hooks, and configuration examples.**
 
 Created and maintained by **Rajveer Jaiswal** (@rajveerjaiswal900-max). A-to-Z Claude is his project, including its branding, design, catalogue, packaging, installation tooling, and documentation.
 
 > **Creator notice:** A-to-Z Claude was created and is maintained by Rajveer Jaiswal (@rajveerjaiswal900-max). This is an independent project and is not an official Anthropic, OpenAI, Google, Microsoft, Cursor, Windsurf, or OpenCode product. See the [Creator & Distribution Notice](A-TO-Z-CLAUDE-DISTRIBUTION.md).
+
+A-to-Z Claude is designed as a multi-agent AI toolkit. Compatibility is resource-specific: each skill may require a particular assistant, provider, connector, or application, so verify its documented requirements before use. The collection does not claim that every skill works in every AI model.
 
 ## What's included
 
@@ -27,8 +29,8 @@ Created and maintained by **Rajveer Jaiswal** (@rajveerjaiswal900-max). A-to-Z C
 | Example skills | 35 | `skills_export/examples/` |
 | Plugin skills | 210 | `skills_export/plugins/` |
 | Uploaded collection | 1 | `skills_export/uploaded/` |
-| ECC skills | 305 | `skills_export/ECC/skills/` |
-| **Total skills** | **559** | `skills_export/` |
+| ECC skills | 306 | `skills_export/ECC/skills/` |
+| **Total skills** | **560** | `skills_export/` |
 | Agent definitions | 72 files | `skills_export/ECC/agents/` |
 | Slash-command prompts | 99 files | `skills_export/ECC/commands/` |
 | Coding rules / guidelines | 121 files | `skills_export/ECC/rules/` |
@@ -45,7 +47,7 @@ For the detailed catalogue and the original collection notes, see **[skills_expo
 | `skills_export/examples/` | Example workflows and reference skills |
 | `skills_export/plugins/` | Plugin-provided skills, grouped by source |
 | `skills_export/uploaded/` | The uploaded Taste skill collection |
-| `skills_export/ECC/skills/` | Engineering-focused skills |
+| `skills_export/ECC/skills/` | Specialist skills across engineering, AI, creative, business, and cross-functional workflows |
 | `skills_export/ECC/agents/` | Specialist sub-agent definitions |
 | `skills_export/ECC/commands/` | Slash-command prompt files |
 | `skills_export/ECC/rules/` | Coding standards and project guidance |

@@ -1,6 +1,6 @@
 # A-to-Z Claude — Skills Collection
 
-The A-to-Z Claude catalogue indexes **559 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
+The A-to-Z Claude catalogue indexes **560 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
 
 ## What is inside
 
@@ -337,7 +337,7 @@ Hooks and MCP settings live in `ECC/hooks/` and `ECC/mcp-configs/`; read the fil
 |---|---|---|
 | `design-taste-frontend` | `uploaded/taste-skill-main/skills/taste-skill` | tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system,… |
 
-### ECC skills (ECC/skills/) - 305
+### ECC skills (ECC/skills/) - 306
 
 | Skill | Folder | What it does |
 |---|---|---|
@@ -354,6 +354,7 @@ Hooks and MCP settings live in `ECC/hooks/` and `ECC/mcp-configs/`; read the fil
 | `agentic-os` | `ECC/skills/agentic-os` | Build persistent multi-agent operating systems on Claude Code. Covers kernel architecture, specialist agents, slash commands, file-based memory, scheduled automation,… |
 | `ai-first-engineering` | `ECC/skills/ai-first-engineering` | Engineering operating model for teams where AI agents generate a large share of implementation output. |
 | `ai-regression-testing` | `ECC/skills/ai-regression-testing` | Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, automated bug-check workflows, and patterns to catch… |
+| `ai-video-storyboard` | `ECC/skills/ai-video-storyboard` | Plan multi-shot AI videos with a visual-continuity bible, provider-aware shot list, per-shot prompts, generation log, and editor handoff. |
 | `android-clean-architecture` | `ECC/skills/android-clean-architecture` | Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and data layer patterns. |
 | `api-connector-builder` | `ECC/skills/api-connector-builder` | Build a new API connector or provider by matching the target repo's existing integration pattern exactly. |
 | `architecture-decision-records` | `ECC/skills/architecture-decision-records` | Capture architectural decisions as numbered ADR markdown files in docs/adr/ with context, alternatives considered, consequences, and an index README. |
