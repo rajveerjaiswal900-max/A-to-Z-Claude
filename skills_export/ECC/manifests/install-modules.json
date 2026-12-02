@@ -887,9 +887,10 @@
     {
       "id": "media-generation",
       "kind": "skills",
-      "description": "Media generation, technical explainers, and AI-assisted editing skills.",
+      "description": "AI video pre-production, media generation, technical explainers, and AI-assisted editing skills.",
       "paths": [
         "skills/blender-motion-state-inspection",
+        "skills/ai-video-storyboard",
         "skills/fal-ai-media",
         "skills/manim-video",
         "skills/remotion-video-creation",
