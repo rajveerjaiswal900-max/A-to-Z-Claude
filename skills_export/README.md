@@ -1,6 +1,6 @@
 # A-to-Z Claude — Skills Collection
 
-The A-to-Z Claude catalogue indexes **561 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
+The A-to-Z Claude catalogue indexes **560 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
 
 ## What is inside
 
@@ -8,7 +8,7 @@ The A-to-Z Claude catalogue indexes **561 skills** plus agents, commands, rules,
 
 | Folder | What it is | Skills |
 |---|---|---|
-| `public/` | Built-in skills (public/) | 9 |
+| `public/` | Built-in skills (public/) | 8 |
 | `examples/` | Example skills (examples/) | 35 |
 | `plugins/` | Plugin skills (plugins/) | 210 |
 | `uploaded/` | Uploaded skill (uploaded/) | 1 |
@@ -63,7 +63,7 @@ Hooks and MCP settings live in `ECC/hooks/` and `ECC/mcp-configs/`; read the fil
 
 ## Skill catalog
 
-### Built-in skills (public/) - 9
+### Built-in skills (public/) - 8
 
 | Skill | Folder | What it does |
 |---|---|---|
