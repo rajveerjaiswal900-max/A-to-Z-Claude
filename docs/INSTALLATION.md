@@ -30,6 +30,13 @@ Restart Claude Code after installation. Then request a task covered by the skill
 
 To install an ECC skill instead, choose one folder under `skills_export/ECC/skills/` and copy that folder into `~/.claude/skills/`.
 
+For example, install the new AI video storyboard planning skill with:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills_export/ECC/skills/ai-video-storyboard ~/.claude/skills/ai-video-storyboard
+```
+
 ## 3. Install one agent or slash command
 
 Agent definitions and command prompts are separate from skills.
