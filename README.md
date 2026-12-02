@@ -44,7 +44,6 @@ For the detailed catalogue and the original collection notes, see **[skills_expo
 | Folder / file | Purpose |
 |---|---|
 | `skills_export/public/` | General-purpose skills |
-| `skills_export/public/mece-opencode-project-team/` | A reusable skill for splitting projects into small OpenCode tasks and reviewing the results |
 | `skills_export/examples/` | Example workflows and reference skills |
 | `skills_export/plugins/` | Plugin-provided skills, grouped by source |
 | `skills_export/uploaded/` | The uploaded Taste skill collection |
@@ -128,7 +127,6 @@ See the [multi-agent installation guide](docs/INSTALL-OTHER-AGENTS.md) for Windo
 - **[Install in other AI agents](docs/INSTALL-OTHER-AGENTS.md)**
 - **[Official distribution & safety notice](A-TO-Z-CLAUDE-DISTRIBUTION.md)**
 - **[Collection notes and limitations](docs/COLLECTION-NOTES.md)**
-- **[MECE + OpenCode beginner guide](docs/MECE-OPENCODE-GUIDE.md)**
 
 ## Contributions
 
