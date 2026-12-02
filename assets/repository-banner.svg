@@ -71,14 +71,14 @@
     <rect x="0" y="0" width="450" height="116" rx="22" fill="url(#card)" stroke="#B8B7FF" stroke-opacity=".28"/>
     <rect x="24" y="25" width="64" height="64" rx="18" fill="#8C7DFF" fill-opacity=".18" stroke="#A99CFF" stroke-opacity=".55"/>
     <path d="M42 69L55 41L69 69M48 59H63" fill="none" stroke="#D8D3FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="112" y="52" fill="#F5F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="750">559 SKILLS</text>
+    <text x="112" y="52" fill="#F5F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="28" font-weight="750">560 SKILLS</text>
     <text x="112" y="82" fill="#9EA7C7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Curated across five collections</text>
 
     <rect x="28" y="142" width="394" height="104" rx="22" fill="url(#card)" stroke="#7CDDE4" stroke-opacity=".25"/>
     <rect x="52" y="164" width="58" height="58" rx="16" fill="#31C8D4" fill-opacity=".13" stroke="#66D8E1" stroke-opacity=".45"/>
     <circle cx="81" cy="184" r="9" fill="none" stroke="#A5F1F3" stroke-width="3"/>
     <path d="M64 211C66 197 96 197 98 211" fill="none" stroke="#A5F1F3" stroke-width="3" stroke-linecap="round"/>
-    <text x="132" y="188" fill="#F5F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="750">72 AGENTS</text>
+    <text x="132" y="188" fill="#F5F6FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="750">77 AGENTS</text>
     <text x="132" y="216" fill="#9EA7C7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Specialist task definitions</text>
 
     <rect x="65" y="274" width="385" height="104" rx="22" fill="url(#card)" stroke="#B8B7FF" stroke-opacity=".25"/>
