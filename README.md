@@ -7,7 +7,7 @@
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/network/members"><img src="https://img.shields.io/github/forks/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=git&label=FORKS" alt="GitHub forks"></a>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/commits/main"><img src="https://img.shields.io/github/last-commit/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github" alt="Last commit"></a>
     <img src="https://img.shields.io/badge/Universal-AI%20Toolkit-7C6CF2?style=for-the-badge" alt="Universal AI toolkit">
-    <img src="https://img.shields.io/badge/Collection-560%20skills-16A085?style=for-the-badge" alt="561 skills">
+    <img src="https://img.shields.io/badge/Collection-560%20skills-16A085?style=for-the-badge" alt="560 skills">
   </p>
 </div>
 
