@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/repository-banner.svg" alt="A-to-Z Claude — Universal AI skills and workflow library" width="100%">
   <p><strong>A universal, searchable AI skills and workflow library for creative, business, and technical projects.</strong></p>
-  <p>560 skills · 72 agent definitions · 99 slash commands · 121 coding rules</p>
+  <p>560 skills · 77 agent definitions · 99 slash commands · 121 coding rules</p>
   <p>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/stargazers"><img src="https://img.shields.io/github/stars/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github&label=STARS" alt="GitHub stars"></a>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/network/members"><img src="https://img.shields.io/github/forks/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=git&label=FORKS" alt="GitHub forks"></a>
@@ -31,7 +31,7 @@ A-to-Z Claude is designed as a multi-agent AI toolkit. Compatibility is resource
 | Uploaded collection | 1 | `skills_export/uploaded/` |
 | ECC skills | 306 | `skills_export/ECC/skills/` |
 | **Total skills** | **560** | `skills_export/` |
-| Agent definitions | 72 files | `skills_export/ECC/agents/` |
+| Agent definitions | 77 files | `skills_export/ECC/agents/` |
 | Slash-command prompts | 99 files | `skills_export/ECC/commands/` |
 | Coding rules / guidelines | 121 files | `skills_export/ECC/rules/` |
 
