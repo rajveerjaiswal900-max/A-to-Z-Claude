@@ -70,7 +70,6 @@ Hooks and MCP settings live in `ECC/hooks/` and `ECC/mcp-configs/`; read the fil
 | `docx` | `public/docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). |
 | `file-reading` | `public/file-reading` | Use this skill when a file has been uploaded but its content is NOT in your context — only its path at /mnt/user-data/uploads/ is listed in an uploaded_files block. |
 | `frontend-design` | `public/frontend-design` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. |
-| `mece-opencode-project-team` | `public/mece-opencode-project-team` | Split a project into small, separate OpenCode jobs, then review reports and summarize the result. |
 | `pdf` | `public/pdf` | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into… |
 | `pdf-reading` | `public/pdf-reading` | Use this skill when you need to read, inspect, or extract content from PDF files — especially when file content is NOT in your context and you need to read it from disk. |
 | `pptx` | `public/pptx` | Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. |
