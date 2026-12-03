@@ -1,13 +1,13 @@
 <div align="center">
   <img src="assets/repository-banner.svg" alt="A-to-Z Claude — Universal AI skills and workflow library" width="100%">
   <p><strong>A universal, searchable AI skills and workflow library for creative, business, and technical projects.</strong></p>
-  <p>560 skills · 77 agent definitions · 99 slash commands · 121 coding rules</p>
+  <p>561 skills · 77 agent definitions · 99 slash commands · 121 coding rules</p>
   <p>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/stargazers"><img src="https://img.shields.io/github/stars/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github&label=STARS" alt="GitHub stars"></a>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/network/members"><img src="https://img.shields.io/github/forks/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=git&label=FORKS" alt="GitHub forks"></a>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/commits/main"><img src="https://img.shields.io/github/last-commit/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github" alt="Last commit"></a>
     <img src="https://img.shields.io/badge/Universal-AI%20Toolkit-7C6CF2?style=for-the-badge" alt="Universal AI toolkit">
-    <img src="https://img.shields.io/badge/Collection-560%20skills-16A085?style=for-the-badge" alt="560 skills">
+    <img src="https://img.shields.io/badge/Collection-561%20skills-16A085?style=for-the-badge" alt="561 skills">
   </p>
 </div>
 
