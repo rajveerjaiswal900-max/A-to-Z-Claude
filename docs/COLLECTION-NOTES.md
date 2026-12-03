@@ -22,7 +22,7 @@ Additional A-to-Z Toolkit resources:
 | Agent definition files | 72 |
 | Slash-command prompt files | 99 |
 | Coding rules / guidelines | 121 |
-| Translated documentation copies under `A-to-Z Toolkit/docs/` | 518 |
+| Translated documentation copies under `ECC/docs/` | 518 |
 
 The 518 translated documentation copies are not included in the 559-skill total.
 
@@ -32,7 +32,7 @@ The 518 translated documentation copies are not included in the 559-skill total.
 - `examples/` — example workflows and skills.
 - `plugins/` — plugin skills grouped by source or plugin identifier.
 - `uploaded/` — the uploaded Taste skill collection.
-- `A-to-Z Toolkit/` — displayed in the A-to-Z Claude catalogue as the Engineering Toolkit; contains upstream engineering skills, agents, commands, rules, hooks, workflows, MCP examples, schemas, manifests, and docs. The A-to-Z Toolkit path and upstream identifiers are retained for compatibility and attribution.
+- `ECC/` — displayed in the A-to-Z Claude catalogue as the Engineering Toolkit; contains upstream engineering skills, agents, commands, rules, hooks, workflows, MCP examples, schemas, manifests, and docs. The A-to-Z Toolkit path and upstream identifiers are retained for compatibility and attribution.
 
 ## Deduplication
 
