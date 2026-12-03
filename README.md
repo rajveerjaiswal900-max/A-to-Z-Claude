@@ -29,13 +29,13 @@ A-to-Z Claude is designed as a multi-agent AI toolkit. Compatibility is resource
 | Example skills | 35 | `skills_export/examples/` |
 | Plugin skills | 210 | `skills_export/plugins/` |
 | Uploaded collection | 1 | `skills_export/uploaded/` |
-| ECC skills | 306 | `skills_export/ECC/skills/` |
+| A-to-Z Toolkit skills | 306 | `skills_export/A-to-Z Toolkit/skills/` |
 | **Total skills** | **560** | `skills_export/` |
-| Agent definitions | 77 files | `skills_export/ECC/agents/` |
-| Slash-command prompts | 99 files | `skills_export/ECC/commands/` |
-| Coding rules / guidelines | 121 files | `skills_export/ECC/rules/` |
+| Agent definitions | 77 files | `skills_export/A-to-Z Toolkit/agents/` |
+| Slash-command prompts | 99 files | `skills_export/A-to-Z Toolkit/commands/` |
+| Coding rules / guidelines | 121 files | `skills_export/A-to-Z Toolkit/rules/` |
 
-The ECC export also includes configuration, hooks, workflows, MCP configuration examples, schemas, manifests, contexts, documentation, and supporting scripts.
+The A-to-Z Toolkit collection also includes configuration, hooks, workflows, MCP configuration examples, schemas, manifests, contexts, documentation, and supporting scripts.
 
 For the detailed catalogue and the original collection notes, see **[skills_export/README.md](skills_export/README.md)**.
 
@@ -47,13 +47,13 @@ For the detailed catalogue and the original collection notes, see **[skills_expo
 | `skills_export/examples/` | Example workflows and reference skills |
 | `skills_export/plugins/` | Plugin-provided skills, grouped by source |
 | `skills_export/uploaded/` | The uploaded Taste skill collection |
-| `skills_export/ECC/skills/` | Specialist skills across engineering, AI, creative, business, and cross-functional workflows |
-| `skills_export/ECC/agents/` | Specialist sub-agent definitions |
-| `skills_export/ECC/commands/` | Slash-command prompt files |
-| `skills_export/ECC/rules/` | Coding standards and project guidance |
-| `skills_export/ECC/hooks/` | Hook examples and automation configuration |
-| `skills_export/ECC/mcp-configs/` | MCP configuration examples |
-| `skills_export/ECC/workflows/` | Workflow utilities and automation examples |
+| `skills_export/A-to-Z Toolkit/skills/` | Specialist skills across engineering, AI, creative, business, and cross-functional workflows |
+| `skills_export/A-to-Z Toolkit/agents/` | Specialist sub-agent definitions |
+| `skills_export/A-to-Z Toolkit/commands/` | Slash-command prompt files |
+| `skills_export/A-to-Z Toolkit/rules/` | Coding standards and project guidance |
+| `skills_export/A-to-Z Toolkit/hooks/` | Hook examples and automation configuration |
+| `skills_export/A-to-Z Toolkit/mcp-configs/` | MCP configuration examples |
+| `skills_export/A-to-Z Toolkit/workflows/` | Workflow utilities and automation examples |
 | `skills_export/DUPLICATES_REMOVED.tsv` | Record of byte-identical files removed during collection |
 | `skills_export/IMAGES_REMOVED.txt` | List of raster images omitted from the export |
 
@@ -77,18 +77,18 @@ cp -R skills_export/public/frontend-design ~/.claude/skills/frontend-design
 
 The installed folder should contain `SKILL.md` at its top level. Restart Claude Code after adding the skill, then ask for the task it describes or refer to the skill by name.
 
-### 3. Add ECC agents or commands selectively
+### 3. Add A-to-Z Toolkit agents or commands selectively
 
 Examples:
 
 ```bash
 # One specialist agent
 mkdir -p ~/.claude/agents
-cp skills_export/ECC/agents/code-reviewer.md ~/.claude/agents/
+cp skills_export/A-to-Z Toolkit/agents/code-reviewer.md ~/.claude/agents/
 
 # One slash command
 mkdir -p ~/.claude/commands
-cp skills_export/ECC/commands/build-fix.md ~/.claude/commands/
+cp skills_export/A-to-Z Toolkit/commands/build-fix.md ~/.claude/commands/
 ```
 
 For more detailed guidance, see **[Installation guide](docs/INSTALLATION.md)**.
@@ -113,7 +113,7 @@ See the [multi-agent installation guide](docs/INSTALL-OTHER-AGENTS.md) for Windo
 
 ## Known collection notes
 
-- The skills total is based on the collection index. The 518 translated `SKILL.md` copies inside `ECC/docs/` are documentation copies and are **not** counted as additional skills.
+- The skills total is based on the collection index. The 518 translated `SKILL.md` copies inside `A-to-Z Toolkit/docs/` are documentation copies and are **not** counted as additional skills.
 - Byte-identical duplicates were removed; the kept-file mapping is recorded in `DUPLICATES_REMOVED.tsv`.
 - Some upstream PNG, JPG, GIF, WEBP, and ICO assets were omitted to reduce export size. Their paths are listed in `IMAGES_REMOVED.txt`; related text and scripts may still be present.
 - This repository does not currently provide one blanket top-level license for every bundled source. Review the original project license and notices for the material you use.
