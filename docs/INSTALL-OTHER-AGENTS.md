@@ -2,7 +2,7 @@
 
 Created and maintained by **Rajveer Jaiswal** ([`@rajveerjaiswal900-max`](https://github.com/rajveerjaiswal900-max)).
 
-A-to-Z Claude contains 559 indexed skill folders in the five collection roots. The installer copies complete portable Agent Skills directories, including supporting references, assets, and scripts, to the selected AI agent's skill directory. It does not convert the separate ECC agent definitions, slash commands, rules, hooks, or MCP configurations into each product's proprietary format.
+A-to-Z Claude contains 559 indexed skill folders in the five collection roots. The installer copies complete portable Agent Skills directories, including supporting references, assets, and scripts, to the selected AI agent's skill directory. It does not convert the separate A-to-Z Toolkit agent definitions, slash commands, rules, hooks, or MCP configurations into each product's proprietary format.
 
 ## Quick start
 
@@ -72,7 +72,7 @@ To target a different project folder:
 
 ## Select a source or individual skills
 
-The default source is all five indexed collections: public, examples, plugins, uploaded, and ECC.
+The default source is all five indexed collections: public, examples, plugins, uploaded, and A-to-Z Toolkit.
 
     # Engineering Toolkit skills only
     python scripts/install-skills.py --agent codex --source ecc
@@ -87,7 +87,7 @@ Run python scripts/install-skills.py --list-agents to display supported paths.
 
 ## What the installer does
 
-- Finds SKILL.md files only in the five indexed collection roots. It does not install translated documentation copies under ECC docs.
+- Finds SKILL.md files only in the five indexed collection roots. It does not install translated documentation copies under A-to-Z Toolkit docs.
 - Reads each skill's frontmatter name and converts it to a portable lowercase directory ID.
 - Keeps the first copy when different source folders resolve to the same ID; duplicate IDs are reported and skipped rather than silently merged.
 - Copies the complete skill directory, including supporting files and subdirectories.
