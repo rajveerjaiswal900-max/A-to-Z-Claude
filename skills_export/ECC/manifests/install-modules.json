@@ -1577,6 +1577,32 @@
       "defaultInstall": false,
       "cost": "light",
       "stability": "stable"
+    },
+    {
+      "id": "education-learning",
+      "kind": "skills",
+      "description": "Human-led lesson planning, inclusive learning design, formative assessment, and educator review workflows.",
+      "paths": [
+        "skills/ai-assisted-lesson-design"
+      ],
+      "targets": [
+        "claude",
+        "claude-project",
+        "cursor",
+        "antigravity",
+        "antigravity-home",
+        "codex",
+        "copilot",
+        "opencode",
+        "codebuddy",
+        "joycode",
+        "qwen",
+        "zed"
+      ],
+      "dependencies": [],
+      "defaultInstall": false,
+      "cost": "light",
+      "stability": "stable"
     }
   ]
 }
