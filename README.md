@@ -13,7 +13,7 @@
 
 # A-to-Z Claude
 
-**A curated, de-duplicated library of 560 AI skills and workflows, plus agents, slash commands, coding rules, hooks, and configuration examples.**
+**A curated, de-duplicated library of 562 AI skills and workflows, plus agents, slash commands, coding rules, hooks, and configuration examples.**
 
 Created and maintained by **Rajveer Jaiswal** (@rajveerjaiswal900-max). A-to-Z Claude is his project, including its branding, design, catalogue, packaging, installation tooling, and documentation.
 
@@ -29,8 +29,8 @@ A-to-Z Claude is designed as a multi-agent AI toolkit. Compatibility is resource
 | Example skills | 35 | `skills_export/examples/` |
 | Plugin skills | 210 | `skills_export/plugins/` |
 | Uploaded collection | 1 | `skills_export/uploaded/` |
-| A-to-Z Toolkit skills | 306 | `skills_export/ECC/skills/` |
-| **Total skills** | **560** | `skills_export/` |
+| A-to-Z Toolkit skills | 308 | `skills_export/ECC/skills/` |
+| **Total skills** | **562** | `skills_export/` |
 | Agent definitions | 77 files | `skills_export/ECC/agents/` |
 | Slash-command prompts | 99 files | `skills_export/ECC/commands/` |
 | Coding rules / guidelines | 121 files | `skills_export/ECC/rules/` |
