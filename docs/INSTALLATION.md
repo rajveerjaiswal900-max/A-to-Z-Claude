@@ -37,6 +37,16 @@ mkdir -p ~/.claude/skills
 cp -R skills_export/ECC/skills/ai-video-storyboard ~/.claude/skills/ai-video-storyboard
 ```
 
+
+To install the AI-assisted lesson design skill, copy its folder:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills_export/ECC/skills/ai-assisted-lesson-design ~/.claude/skills/ai-assisted-lesson-design
+```
+
+Review the skill's privacy and educator-review safeguards before using it with any learning materials. Do not upload identifiable learner records to an AI service without institutional authorization.
+
 ## 3. Install one agent or slash command
 
 Agent definitions and command prompts are separate from skills.
