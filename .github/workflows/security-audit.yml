@@ -56,7 +56,7 @@ jobs:
         with:
           node-version: '22.x'
       - name: Run Sentinel API tests
-        run: npm test
+        run: node --test
 
   secret-scan:
     name: Scan repository history for exposed secrets
