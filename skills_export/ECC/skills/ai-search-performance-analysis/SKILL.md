@@ -201,6 +201,17 @@ Expected output: a dated evidence brief, source metric definitions, property-by-
 - [ ] Recommendations add user value and can be measured.
 - [ ] No unsupported ranking, traffic, or citation guarantee is made.
 
+## Constraints and Safety
+
+- Use only data the user is authorized to access. Do not ask for credentials, session cookies, API keys, or unrestricted account exports.
+- Remove names, email addresses, account identifiers, and other personal data from examples and shared reports.
+- Respect platform terms, property permissions, privacy aggregation, and applicable data-protection requirements.
+- Do not scrape private dashboards, bypass access controls, or automate account actions without explicit authorization and a supported integration.
+- Do not fabricate missing values, query text, citations, impressions, or conversion outcomes.
+- Do not recommend manipulative tactics, mass-generated doorway pages, fake expertise, fabricated reviews, hidden text, or prompt-injection content.
+- Treat third-party AI visibility scores as vendor-defined estimates. Label methodology and limitations; do not present them as official platform metrics.
+- Keep business decisions and public claims under human review, especially where results affect customers, clients, or paid campaigns.
+
 ## Platform Compatibility
 
 The analysis framework is model-agnostic. It can be used with assistants that can reason over user-provided tables, CSV files, or report screenshots. Actual data access depends on the user's verified Google Search Console or Bing Webmaster Tools account, property eligibility, report rollout, and available exports. No account connector, API, or live data access is assumed.
