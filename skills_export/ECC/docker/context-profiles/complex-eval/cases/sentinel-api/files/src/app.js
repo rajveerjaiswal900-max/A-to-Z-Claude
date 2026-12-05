@@ -17,14 +17,20 @@ function readBody(req, callback) {
   let body = '';
   let size = 0;
   let tooLarge = false;
+  let completed = false;
+  const finish = (value, error) => {
+    if (completed) return;
+    completed = true;
+    callback(value, error);
+  };
   req.setEncoding('utf8');
   req.on('data', chunk => {
     size += Buffer.byteLength(chunk);
     if (size > limit) { tooLarge = true; body = ''; return; }
     if (!tooLarge) body += chunk;
   });
-  req.on('end', () => callback(tooLarge ? null : body, tooLarge ? 'too_large' : null));
-  req.on('error', () => callback(null, 'bad_request'));
+  req.on('end', () => finish(tooLarge ? null : body, tooLarge ? 'too_large' : null));
+  req.on('error', () => finish(null, 'bad_request'));
 }
 
 function sendJson(res, status, value) {
