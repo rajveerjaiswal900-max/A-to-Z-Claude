@@ -18,6 +18,46 @@ permissions:
   contents: read
 
 jobs:
+  ecc-tests:
+    name: ECC validation and regression suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: skills_export/ECC
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22.x'
+      - name: Install dependencies without lifecycle scripts
+        run: npm ci --ignore-scripts
+      - name: Run ECC tests and validators
+        run: npm test
+
+  sentinel-api-tests:
+    name: Sentinel API regression tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: skills_export/ECC/docker/context-profiles/complex-eval/cases/sentinel-api/files
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22.x'
+      - name: Run Sentinel API tests
+        run: npm test
+
   secret-scan:
     name: Scan repository history for exposed secrets
     runs-on: ubuntu-latest
