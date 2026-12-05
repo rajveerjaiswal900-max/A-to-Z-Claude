@@ -1,6 +1,6 @@
 # A-to-Z Claude — Skills Collection
 
-The A-to-Z Claude catalogue indexes **562 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
+The A-to-Z Claude catalogue indexes **563 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
 
 ## What is inside
 
@@ -12,7 +12,7 @@ The A-to-Z Claude catalogue indexes **562 skills** plus agents, commands, rules,
 | `examples/` | Example skills (examples/) | 35 |
 | `plugins/` | Plugin skills (plugins/) | 210 |
 | `uploaded/` | Uploaded skill (uploaded/) | 1 |
-| `ECC/skills/` | Engineering Toolkit skills (upstream A-to-Z Toolkit folder) | 308 |
+| `ECC/skills/` | Engineering Toolkit skills (upstream A-to-Z Toolkit folder) | 309 |
 | `ECC/agents/` | Engineering Toolkit specialist agents | 77 files |
 | `ECC/commands/` | Engineering Toolkit slash-command prompts | 99 files |
 | `ECC/rules/` | Engineering Toolkit coding standards | 121 files |
@@ -356,6 +356,7 @@ Hooks and MCP settings live in `ECC/hooks/` and `ECC/mcp-configs/`; read the fil
 | `ai-regression-testing` | `ECC/skills/ai-regression-testing` | Regression testing strategies for AI-assisted development. Sandbox-mode API testing without database dependencies, automated bug-check workflows, and patterns to catch… |
 | `ai-video-storyboard` | `ECC/skills/ai-video-storyboard` | Plan multi-shot AI videos with a visual-continuity bible, provider-aware shot list, per-shot prompts, generation log, and editor handoff. |
 | `ai-assisted-lesson-design` | `ECC/skills/ai-assisted-lesson-design` | Design human-led, inclusive lessons with measurable objectives, activities, formative checks, rubrics, and teacher verification. |
+| `ai-search-performance-analysis` | `ECC/skills/ai-search-performance-analysis` | Analyze generative-AI search performance using verified Search Console and Bing Webmaster metrics, query groups, impression share, and cited pages. |
 | `creator-brand-partnership-ops` | `ECC/skills/creator-brand-partnership-ops` | Organize transparent creator-brand collaborations with briefs, deliverables, approvals, disclosure planning, usage rights, and campaign closeout. |
 | `android-clean-architecture` | `ECC/skills/android-clean-architecture` | Clean Architecture patterns for Android and Kotlin Multiplatform projects — module structure, dependency rules, UseCases, Repositories, and data layer patterns. |
 | `api-connector-builder` | `ECC/skills/api-connector-builder` | Build a new API connector or provider by matching the target repo's existing integration pattern exactly. |
