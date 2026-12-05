@@ -47,6 +47,15 @@ cp -R skills_export/ECC/skills/ai-assisted-lesson-design ~/.claude/skills/ai-ass
 
 Review the skill's privacy and educator-review safeguards before using it with any learning materials. Do not upload identifiable learner records to an AI service without institutional authorization.
 
+To install the AI search performance analysis skill for reporting work:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills_export/ECC/skills/ai-search-performance-analysis ~/.claude/skills/ai-search-performance-analysis
+```
+
+Use it with report exports you are authorized to access. It does not connect to Search Console or Bing automatically, and it must not invent missing metrics.
+
 ## 3. Install one agent or slash command
 
 Agent definitions and command prompts are separate from skills.
