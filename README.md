@@ -1,19 +1,19 @@
 <div align="center">
   <img src="assets/repository-banner.svg" alt="A-to-Z Claude — Universal AI skills and workflow library" width="100%">
   <p><strong>A universal, searchable AI skills and workflow library for creative, business, and technical projects.</strong></p>
-  <p>561 skills · 77 agent definitions · 99 slash commands · 121 coding rules</p>
+  <p>563 skills · 77 agent definitions · 99 slash commands · 121 coding rules</p>
   <p>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/stargazers"><img src="https://img.shields.io/github/stars/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github&label=STARS" alt="GitHub stars"></a>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/network/members"><img src="https://img.shields.io/github/forks/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=git&label=FORKS" alt="GitHub forks"></a>
     <a href="https://github.com/rajveerjaiswal900-max/A-to-Z-Claude/commits/main"><img src="https://img.shields.io/github/last-commit/rajveerjaiswal900-max/A-to-Z-Claude?style=for-the-badge&logo=github" alt="Last commit"></a>
     <img src="https://img.shields.io/badge/Universal-AI%20Toolkit-7C6CF2?style=for-the-badge" alt="Universal AI toolkit">
-    <img src="https://img.shields.io/badge/Collection-561%20skills-16A085?style=for-the-badge" alt="561 skills">
+    <img src="https://img.shields.io/badge/Collection-563%20skills-16A085?style=for-the-badge" alt="563 skills">
   </p>
 </div>
 
 # A-to-Z Claude
 
-**A curated, de-duplicated library of 562 AI skills and workflows, plus agents, slash commands, coding rules, hooks, and configuration examples.**
+**A curated, de-duplicated library of 563 AI skills and workflows, plus agents, slash commands, coding rules, hooks, and configuration examples.**
 
 Created and maintained by **Rajveer Jaiswal** (@rajveerjaiswal900-max). A-to-Z Claude is his project, including its branding, design, catalogue, packaging, installation tooling, and documentation.
 
@@ -29,8 +29,8 @@ A-to-Z Claude is designed as a multi-agent AI toolkit. Compatibility is resource
 | Example skills | 35 | `skills_export/examples/` |
 | Plugin skills | 210 | `skills_export/plugins/` |
 | Uploaded collection | 1 | `skills_export/uploaded/` |
-| A-to-Z Toolkit skills | 308 | `skills_export/ECC/skills/` |
-| **Total skills** | **562** | `skills_export/` |
+| A-to-Z Toolkit skills | 309 | `skills_export/ECC/skills/` |
+| **Total skills** | **563** | `skills_export/` |
 | Agent definitions | 77 files | `skills_export/ECC/agents/` |
 | Slash-command prompts | 99 files | `skills_export/ECC/commands/` |
 | Coding rules / guidelines | 121 files | `skills_export/ECC/rules/` |
