@@ -105,13 +105,24 @@ function runTests() {
     assert.strictEqual(isAllowedOrigin(null, allowed), true);
   })) passed++; else failed++;
 
-  if (test('loopback origins are allowed', () => {
-    assert.strictEqual(isAllowedOrigin('http://127.0.0.1:4517', allowed), true);
-    assert.strictEqual(isAllowedOrigin('http://localhost:4517', allowed), true);
+  if (test('same-origin loopback origins are allowed', () => {
+    assert.strictEqual(isAllowedOrigin('http://127.0.0.1:4517', allowed, '127.0.0.1:4517'), true);
+    assert.strictEqual(isAllowedOrigin('http://localhost:4517', allowed, 'localhost:4517'), true);
   })) passed++; else failed++;
 
-  if (test('cross-site origins are rejected', () => {
-    assert.strictEqual(isAllowedOrigin('https://evil.example.com', allowed), false);
+  if (test('rejects a different localhost port (cross-origin CSRF)', () => {
+    assert.strictEqual(isAllowedOrigin('http://localhost:3000', allowed, 'localhost:4517'), false);
+    assert.strictEqual(isAllowedOrigin('http://127.0.0.1:3000', allowed, '127.0.0.1:4517'), false);
+  })) passed++; else failed++;
+
+  if (test('rejects a different loopback hostname alias', () => {
+    assert.strictEqual(isAllowedOrigin('http://localhost:4517', allowed, '127.0.0.1:4517'), false);
+  })) passed++; else failed++;
+
+  if (test('rejects HTTPS, cross-site and malformed origins', () => {
+    assert.strictEqual(isAllowedOrigin('https://127.0.0.1:4517', allowed, '127.0.0.1:4517'), false);
+    assert.strictEqual(isAllowedOrigin('https://evil.example.com', allowed, '127.0.0.1:4517'), false);
+    assert.strictEqual(isAllowedOrigin('not a url', allowed, '127.0.0.1:4517'), false);
   })) passed++; else failed++;
 
   if (test('malformed origins are rejected', () => {
