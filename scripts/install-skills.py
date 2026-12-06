@@ -153,7 +153,28 @@ def copy_skill(source_dir: Path, destination: Path, overwrite: bool) -> bool:
 
 def destination_for(agent: str, scope: str, project_dir: Path) -> Path:
     relative = UNIVERSAL_TARGETS[scope] if agent == "universal" else AGENTS[agent][scope]
-    return (project_dir / relative).resolve() if scope == "project" else relative.expanduser()
+    if scope != "project":
+        return relative.expanduser()
+
+    # A project checkout is untrusted input. Never follow a symlink in the
+    # agent-config path: e.g. .claude -> ~/.ssh could redirect skill writes
+    # outside the selected project directory.
+    project_root = project_dir.resolve()
+    candidate = project_root / relative
+    current = project_root
+    for part in relative.parts:
+        current = current / part
+        if current.is_symlink():
+            raise ValueError(
+                "Refusing project install through symlinked path component: {}".format(current)
+            )
+
+    resolved = candidate.resolve()
+    if not resolved.is_relative_to(project_root):
+        raise ValueError(
+            "Refusing project install destination outside project directory: {}".format(resolved)
+        )
+    return resolved
 
 def main() -> int:
     parser = argparse.ArgumentParser(
@@ -227,7 +248,12 @@ def main() -> int:
     total_skipped = 0
     total_failed = 0
     for agent in selected_agents:
-        skill_root = destination_for(agent, args.scope, project_dir)
+        try:
+            skill_root = destination_for(agent, args.scope, project_dir)
+        except ValueError as exc:
+            print("  Refusing unsafe install destination: {}".format(exc), file=sys.stderr)
+            total_failed += 1
+            continue
         print("\n{} -> {}".format(agent, skill_root))
         installed = 0
         skipped = 0
