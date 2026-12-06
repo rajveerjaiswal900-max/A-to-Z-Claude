@@ -14,6 +14,8 @@ const { renderControlPlaneViewHtml } = require('./control-plane-view-ui');
 const { createControlPlaneViewSource } = require('./control-plane-view');
 const { runWorkItemMutation } = require('./work-item-runner');
 
+const MAX_REQUEST_BODY_BYTES = 64 * 1024;
+
 // Host/Origin gating lives in scripts/lib/loopback-guard.js so every ECC
 // loopback server shares one hardened implementation; re-exported below to
 // keep this module's public API stable.
@@ -92,7 +94,16 @@ function sendText(res, statusCode, body, contentType = 'text/plain; charset=utf-
 
 async function readRequestJson(req) {
   const chunks = [];
-  for await (const chunk of req) chunks.push(chunk);
+  let size = 0;
+  for await (const chunk of req) {
+    size += chunk.length;
+    if (size > MAX_REQUEST_BODY_BYTES) {
+      const error = new Error('request body too large');
+      error.statusCode = 413;
+      throw error;
+    }
+    chunks.push(chunk);
+  }
   if (chunks.length === 0) return {};
   const raw = Buffer.concat(chunks).toString('utf8').trim();
   if (!raw) return {};
@@ -354,7 +365,7 @@ function createControlPaneServer(options = {}) {
 
       sendJson(res, 404, { ok: false, error: 'not found' });
     } catch (error) {
-      sendJson(res, 500, {
+      sendJson(res, error.statusCode === 413 ? 413 : 500, {
         ok: false,
         error: error.message
       });
