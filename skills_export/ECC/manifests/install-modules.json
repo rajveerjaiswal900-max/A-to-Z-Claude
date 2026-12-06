@@ -893,6 +893,7 @@
       "paths": [
         "skills/blender-motion-state-inspection",
         "skills/ai-video-storyboard",
+        "skills/ai-media-provenance-workflow",
         "skills/fal-ai-media",
         "skills/manim-video",
         "skills/remotion-video-creation",
