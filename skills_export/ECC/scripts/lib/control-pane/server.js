@@ -187,7 +187,7 @@ function createControlPaneServer(options = {}) {
         sendJson(res, 421, { ok: false, error: 'Misdirected request' });
         return;
       }
-      if (!isAllowedOrigin(req.headers.origin, allowedHostnames)) {
+      if (!isAllowedOrigin(req.headers.origin, allowedHostnames, req.headers.host)) {
         sendJson(res, 403, { ok: false, error: 'Forbidden origin' });
         return;
       }
