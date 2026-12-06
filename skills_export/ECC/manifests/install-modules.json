@@ -34,7 +34,6 @@
       "kind": "agents",
       "description": "Agent definitions and project-level agent guidance.",
       "paths": [
-        ".agents",
         "agents",
         "AGENTS.md"
       ],
@@ -145,21 +144,10 @@
       "description": "Baseline platform configs, package-manager setup, and MCP catalog.",
       "paths": [
         ".claude-plugin",
-        ".codex",
-        ".cursor",
-        ".gemini",
-        ".opencode",
-        ".pi",
-        ".qwen",
-        ".zed",
         "mcp-configs",
         "scripts/auto-update.js",
         "scripts/setup-package-manager.js",
-        "scripts/lib/package-manager.js",
-        ".hermes",
-        ".openclaw",
-        ".kimi",
-        ".adal"
+        "scripts/lib/package-manager.js"
       ],
       "targets": [
         "claude",
@@ -193,9 +181,6 @@
       "description": "Core framework, language, and application-engineering skills.",
       "paths": [
         "skills/android-clean-architecture",
-        "skills/angular-developer",
-        "skills/api-design",
-        "skills/backend-patterns",
         "skills/bengali-nlp",
         "skills/yoruba-localization-testing",
         "skills/coding-standards",
@@ -211,11 +196,6 @@
         "skills/django-verification",
         "skills/dotnet-patterns",
         "skills/fastapi-patterns",
-        "skills/frontend-design-direction",
-        "skills/frontend-patterns",
-        "skills/i18n-sync",
-        "skills/frontend-slides",
-        "skills/make-interfaces-feel-better",
         "skills/golang-patterns",
         "skills/golang-testing",
         "skills/java-coding-standards",
@@ -238,9 +218,6 @@
         "skills/quarkus-tdd",
         "skills/quarkus-verification",
         "skills/rails-patterns",
-        "skills/react-patterns",
-        "skills/react-performance",
-        "skills/react-testing",
         "skills/rust-patterns",
         "skills/rust-testing",
         "skills/godot-patterns",
@@ -249,24 +226,17 @@
         "skills/springboot-tdd",
         "skills/springboot-verification",
         "skills/typescript-patterns",
-        "skills/ui-to-vue",
         "skills/vue-patterns",
-        "skills/accessibility",
         "skills/bun-runtime",
-        "skills/design-system",
         "skills/django-celery",
         "skills/flutter-dart-code-review",
-        "skills/frontend-a11y",
         "skills/generating-python-installer",
         "skills/hexagonal-architecture",
         "skills/motion-advanced",
         "skills/motion-foundations",
         "skills/motion-patterns",
-        "skills/nextjs-turbopack",
-        "skills/nuxt4-patterns",
         "skills/react-native-patterns",
         "skills/tinystruct-patterns",
-        "skills/vite-patterns",
         "skills/leanrea"
       ],
       "targets": [
@@ -413,7 +383,6 @@
         "skills/council",
         "skills/council-multi-model",
         "skills/dev-team",
-        "skills/e2e-testing",
         "skills/error-handling",
         "skills/eval-harness",
         "skills/hookify-rules",
@@ -434,7 +403,6 @@
         "skills/agent-self-evaluation",
         "skills/architecture-decision-records",
         "skills/brownfield-retrospective",
-        "skills/browser-qa",
         "skills/ck",
         "skills/click-path-audit",
         "skills/codebase-onboarding",
@@ -650,7 +618,6 @@
         "skills/lead-intelligence",
         "skills/product-capability",
         "skills/social-graph-ranker",
-        "skills/seo",
         "skills/ai-search-performance-analysis",
         "skills/market-research",
         "skills/brand-discovery",
@@ -896,7 +863,6 @@
         "skills/fal-ai-media",
         "skills/manim-video",
         "skills/remotion-video-creation",
-        "skills/ui-demo",
         "skills/video-editing",
         "skills/videodb",
         "skills/taste",
@@ -1078,7 +1044,6 @@
       "description": "Deployment workflows, Docker patterns, and infrastructure skills.",
       "paths": [
         "skills/cisco-ios-patterns",
-        "skills/deployment-patterns",
         "skills/docker-patterns",
         "skills/terminal-opener",
         "skills/homelab-network-readiness",
@@ -1285,9 +1250,7 @@
       "id": "docs-ru",
       "kind": "docs",
       "description": "Russian (ru) translated reference docs for agents, commands, skills, and rules.",
-      "paths": [
-        "docs/ru"
-      ],
+      "paths": [],
       "targets": [
         "claude",
         "claude-project"
@@ -1317,9 +1280,7 @@
       "id": "docs-vi-vn",
       "kind": "docs",
       "description": "Vietnamese (vi-VN) translated reference docs for agents, commands, skills, and rules.",
-      "paths": [
-        "docs/vi-VN"
-      ],
+      "paths": [],
       "targets": [
         "claude",
         "claude-project"
@@ -1349,9 +1310,7 @@
       "id": "docs-bn",
       "kind": "docs",
       "description": "Bengali (bn) translated reference documentation.",
-      "paths": [
-        "docs/bn"
-      ],
+      "paths": [],
       "targets": [
         "claude",
         "claude-project"
@@ -1381,9 +1340,7 @@
       "id": "docs-uk-ua",
       "kind": "docs",
       "description": "Ukrainian (uk-UA) translated reference docs for agents, commands, skills, and rules.",
-      "paths": [
-        "docs/uk-UA"
-      ],
+      "paths": [],
       "targets": [
         "claude",
         "claude-project"
