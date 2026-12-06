@@ -56,6 +56,17 @@ cp -R skills_export/ECC/skills/ai-search-performance-analysis ~/.claude/skills/a
 
 Use it with report exports you are authorized to access. It does not connect to Search Console or Bing automatically, and it must not invent missing metrics.
 
+## AI media provenance workflow
+
+To document an AI-assisted image, video, or audio asset's sources, edits, Content Credentials/C2PA validation status, rights review, and platform disclosure decision:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills_export/ECC/skills/ai-media-provenance-workflow ~/.claude/skills/ai-media-provenance-workflow
+```
+
+The skill creates a review and handoff record; it does not certify factual truth, ownership, or legal clearance. Check current platform disclosure rules before publishing and do not upload confidential media to external validators without authorization.
+
 ## 3. Install one agent or slash command
 
 Agent definitions and command prompts are separate from skills.
