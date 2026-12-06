@@ -36,13 +36,19 @@ function isAllowedHostHeader(hostHeader, allowedHostnames) {
   return allowedHostnames.has(hostname);
 }
 
-// Origin is absent on same-origin navigations and CLI clients; when present
-// it must resolve to an allowed hostname.
-function isAllowedOrigin(originHeader, allowedHostnames) {
+// Origin is absent on same-origin navigations and CLI clients; when present,
+// it must match the request Host exactly. Hostname-only checks are insufficient:
+// a page served from localhost:3000 is a different origin from localhost:4517.
+function isAllowedOrigin(originHeader, allowedHostnames, hostHeader) {
   if (!originHeader || typeof originHeader !== 'string') return true;
+  if (!hostHeader || !isAllowedHostHeader(hostHeader, allowedHostnames)) return false;
   try {
-    const url = new URL(originHeader);
-    return allowedHostnames.has(url.hostname.toLowerCase());
+    const origin = new URL(originHeader);
+    const requestOrigin = new URL(`http://${hostHeader}`);
+    return origin.protocol === 'http:'
+      && origin.origin === originHeader
+      && origin.origin === requestOrigin.origin
+      && allowedHostnames.has(origin.hostname.toLowerCase());
   } catch {
     return false;
   }
