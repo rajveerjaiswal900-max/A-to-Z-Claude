@@ -22,7 +22,7 @@ The following fixes were committed directly to `main`:
 |---|---:|---|
 | Project installer could follow a symlink out of the selected project | High | Fixed in `620fe95` |
 | Loopback Origin check trusted any localhost port | High | Fixed in `303e188`, `b78b448`, `1fe430e`; regression tests added |
-| Control Pane buffered unlimited JSON request bodies | Medium | Fixed in `14d9432` |
+| Control Pane buffered unlimited JSON request bodies | Medium | Fixed in `14d9432` and hardened in `70309ee` |
 | Sentinel Paste API stored XSS in HTML view | High | Fixed in `8ef3c17` |
 | Sentinel Paste API file path traversal / symlink escape | High | Fixed in `8ef3c17` |
 | Sentinel Paste API committed admin placeholder and predictable delete tokens | High | Fixed in `fd7a439`, `9383525` |
