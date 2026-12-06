@@ -1,0 +1,120 @@
+name: Repository Security Audit
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Monday 08:00 Asia/Kolkata (02:30 UTC)
+    - cron: '30 2 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: repository-security-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  ecc-tests:
+    name: ECC validation and regression suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: skills_export/ECC
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22.x'
+      - name: Install dependencies without lifecycle scripts
+        run: npm ci --ignore-scripts
+      - name: Run ECC tests and validators
+        run: npm test
+
+  sentinel-api-tests:
+    name: Sentinel API regression tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: skills_export/ECC/docker/context-profiles/complex-eval/cases/sentinel-api/files
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22.x'
+      - name: Run Sentinel API tests
+        run: node --test
+
+  secret-scan:
+    name: Scan repository history for exposed secrets
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout full history
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan with Gitleaks
+        uses: gitleaks/gitleaks-action@e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e # v3.0.0
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GITLEAKS_ENABLE_COMMENTS: 'false'
+          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: 'false'
+
+  dependencies:
+    name: Audit ECC dependencies
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: skills_export/ECC
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Setup Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22.x'
+      - name: Install pinned npm
+        run: |
+          npm install --global npm@11.21.2 --ignore-scripts --no-audit --no-fund
+          test "$(npm --version)" = "11.21.2"
+      - name: Install dependencies without lifecycle scripts
+        run: npm ci --ignore-scripts
+      - name: Verify package signatures
+        run: npm audit signatures
+      - name: Check dependency advisories
+        run: npm audit --audit-level=high
+      - name: Report outdated direct dependencies
+        run: |
+          npm outdated --json > "$RUNNER_TEMP/npm-outdated.json" || true
+          node - "$RUNNER_TEMP/npm-outdated.json" <<'NODE'
+          const fs = require('node:fs');
+          const file = process.argv[2];
+          let outdated = {};
+          try { outdated = JSON.parse(fs.readFileSync(file, 'utf8')); } catch {}
+          const rows = Object.entries(outdated);
+          const lines = rows.map(([name, item]) =>
+            '| ' + name + ' | ' + (item.current || '—') + ' | ' +
+            (item.wanted || '—') + ' | ' + (item.latest || '—') + ' |');
+          const summary = rows.length
+            ? ['### Outdated direct dependencies', '', '| Package | Current | Wanted | Latest |', '|---|---:|---:|---:|', ...lines].join('\n')
+            : '### Outdated direct dependencies\n\nNo outdated direct dependencies reported.';
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, summary + '\n');
+          NODE
