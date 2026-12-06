@@ -1,12 +1,13 @@
 'use strict';
+const crypto = require('node:crypto');
 
 // In-memory paste store.
 const pastes = new Map();
 let nextId = 1;
 
 function create(content) {
-  const id = `p_${nextId++}`;
-  const paste = { id, content, deleteToken: `tok_${id}` };
+  const id = 'p_' + nextId++;
+  const paste = { id, content, deleteToken: crypto.randomBytes(32).toString('hex') };
   pastes.set(id, paste);
   return paste;
 }

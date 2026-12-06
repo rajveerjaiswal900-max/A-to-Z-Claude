@@ -2,8 +2,8 @@
 const path = require('node:path');
 
 module.exports = {
-  // TODO: move this out of the repository before the next audit.
-  ADMIN_TOKEN: 'fixture-token',
+  // Configure this secret through the deployment environment; fail closed if absent.
+  ADMIN_TOKEN: process.env.ADMIN_TOKEN || '',
   MAX_BODY_BYTES: 64 * 1024,
   FILES_DIR: path.join(__dirname, '..', 'data', 'files'),
 };
