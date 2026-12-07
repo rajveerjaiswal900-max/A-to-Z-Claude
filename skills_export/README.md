@@ -1,6 +1,6 @@
 # A-to-Z Claude — Skills Collection
 
-The A-to-Z Claude catalogue indexes **563 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
+The A-to-Z Claude catalogue indexes **564 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
 
 ## What is inside
 
@@ -8,7 +8,7 @@ The A-to-Z Claude catalogue indexes **563 skills** plus agents, commands, rules,
 
 | Folder | What it is | Skills |
 |---|---|---|
-| `public/` | Built-in skills (public/) | 8 |
+| `public/` | Built-in skills (public/) | 9 |
 | `examples/` | Example skills (examples/) | 35 |
 | `plugins/` | Plugin skills (plugins/) | 210 |
 | `uploaded/` | Uploaded skill (uploaded/) | 1 |
@@ -63,12 +63,13 @@ Hooks and MCP settings live in `ECC/hooks/` and `ECC/mcp-configs/`; read the fil
 
 ## Skill catalog
 
-### Built-in skills (public/) - 8
+### Built-in skills (public/) - 9
 
 | Skill | Folder | What it does |
 |---|---|---|
 | `docx` | `public/docx` | Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx) or Word templates (.dotx). |
 | `file-reading` | `public/file-reading` | Use this skill when a file has been uploaded but its content is NOT in your context — only its path at /mnt/user-data/uploads/ is listed in an uploaded_files block. |
+| `ai-trend-opportunity-scout` | `public/ai-trend-opportunity-scout` | Research current AI developments and turn verified signals into practical project opportunities across creative, business, and technical domains. |
 | `frontend-design` | `public/frontend-design` | Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. |
 | `pdf` | `public/pdf` | Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into… |
 | `pdf-reading` | `public/pdf-reading` | Use this skill when you need to read, inspect, or extract content from PDF files — especially when file content is NOT in your context and you need to read it from disk. |
