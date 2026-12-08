@@ -1604,6 +1604,32 @@
       "defaultInstall": false,
       "cost": "light",
       "stability": "stable"
+    },
+    {
+      "id": "ai-agent-observability",
+      "kind": "skills",
+      "description": "Privacy-aware tracing, metrics, debugging, and operational monitoring for AI agents and multi-step LLM applications.",
+      "paths": [
+        "skills/ai-agent-observability"
+      ],
+      "targets": [
+        "claude",
+        "claude-project",
+        "cursor",
+        "antigravity",
+        "antigravity-home",
+        "codex",
+        "copilot",
+        "opencode",
+        "codebuddy",
+        "joycode",
+        "qwen",
+        "zed"
+      ],
+      "dependencies": [],
+      "defaultInstall": false,
+      "cost": "medium",
+      "stability": "beta"
     }
   ]
 }

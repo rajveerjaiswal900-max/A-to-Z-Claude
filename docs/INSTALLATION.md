@@ -114,3 +114,15 @@ This repository includes a resource collection and a file-copy installer. Copyin
 ## Android / Termux note
 
 The shell commands above are Linux-style file operations and can help you browse or organize the repository in Termux. They do not install Claude Code on Android or guarantee that a particular Claude product runs inside Termux. Use a supported Claude environment to load and run the selected resources.
+
+
+## 7. Install the AI agent observability skill
+
+To add the privacy-aware AI Agent Observability workflow to Claude Code:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills_export/ECC/skills/ai-agent-observability ~/.claude/skills/ai-agent-observability
+```
+
+The skill provides planning and implementation guidance; it does not install an OpenTelemetry SDK, configure a telemetry backend, or enable data collection. Review its privacy constraints and verify the current framework and GenAI convention versions before implementing instrumentation.
