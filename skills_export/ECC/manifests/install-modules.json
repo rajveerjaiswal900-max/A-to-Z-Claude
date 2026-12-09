@@ -657,7 +657,8 @@
         "skills/competitive-platform-analysis",
         "skills/competitive-report-structure",
         "skills/marketing-campaign",
-        "skills/creator-brand-partnership-ops"
+        "skills/creator-brand-partnership-ops",
+        "skills/ai-grant-proposal-development"
       ],
       "targets": [
         "claude",
