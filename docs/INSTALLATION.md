@@ -56,6 +56,13 @@ cp -R skills_export/ECC/skills/ai-search-performance-analysis ~/.claude/skills/a
 
 Use it with report exports you are authorized to access. It does not connect to Search Console or Bing automatically, and it must not invent missing metrics.
 
+To prepare or review a grant application, install the AI grant proposal development skill:
+
+    mkdir -p ~/.claude/skills
+    cp -R skills_export/ECC/skills/ai-grant-proposal-development ~/.claude/skills/ai-grant-proposal-development
+
+Use the funder's current official notice as the source of truth. The skill creates drafts and compliance checks; an authorized applicant must verify facts, approve budgets, and submit the application.
+
 ## 3. Install one agent or slash command
 
 Agent definitions and command prompts are separate from skills.
