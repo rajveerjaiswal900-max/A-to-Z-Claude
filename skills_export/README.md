@@ -1,6 +1,6 @@
 # A-to-Z Claude — Skills Collection
 
-The A-to-Z Claude catalogue indexes **564 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
+The A-to-Z Claude catalogue indexes **565 skills** plus agents, commands, rules, hooks, and configuration files. **Created and maintained by Rajveer Jaiswal** (@rajveerjaiswal900-max), who is responsible for the project's identity, design, catalogue, packaging, installer, and documentation. Any third-party materials included retain applicable original notices and license terms. Every skill is a folder with a `SKILL.md` file (name + description + instructions) and optional `scripts/`, `references/` and `assets/` next to it.
 
 ## What is inside
 
@@ -12,7 +12,7 @@ The A-to-Z Claude catalogue indexes **564 skills** plus agents, commands, rules,
 | `examples/` | Example skills (examples/) | 35 |
 | `plugins/` | Plugin skills (plugins/) | 210 |
 | `uploaded/` | Uploaded skill (uploaded/) | 1 |
-| `ECC/skills/` | Engineering Toolkit skills (upstream A-to-Z Toolkit folder) | 309 |
+| `ECC/skills/` | Engineering Toolkit skills (upstream A-to-Z Toolkit folder) | 310 |
 | `ECC/agents/` | Engineering Toolkit specialist agents | 77 files |
 | `ECC/commands/` | Engineering Toolkit slash-command prompts | 99 files |
 | `ECC/rules/` | Engineering Toolkit coding standards | 121 files |
@@ -651,3 +651,7 @@ Hooks and MCP settings live in `ECC/hooks/` and `ECC/mcp-configs/`; read the fil
 | `workspace-surface-audit` | `ECC/skills/workspace-surface-audit` | Audit the active repo, MCP servers, plugins, connectors, env surfaces, and harness setup, then recommend the highest-value A-to-Z Toolkit-native skills, hooks, agents, and operator… |
 | `x-api` | `ECC/skills/x-api` | X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. |
 | `yoruba-localization-testing` | `ECC/skills/yoruba-localization-testing` | Test Yoruba (yo) and English bilingual interfaces for tone marks, underdots, Unicode normalization, translation fallback, and accessibility. |
+
+## Media generation and localization
+
+- **`multilingual-video-localization`** — Plan and quality-check subtitles, captions, translated metadata, dubbing scripts, rights, and multilingual video release workflows. Human language review is required before publication.
