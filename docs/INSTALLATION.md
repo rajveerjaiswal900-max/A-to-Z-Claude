@@ -56,6 +56,17 @@ cp -R skills_export/ECC/skills/ai-search-performance-analysis ~/.claude/skills/a
 
 Use it with report exports you are authorized to access. It does not connect to Search Console or Bing automatically, and it must not invent missing metrics.
 
+## Multilingual video localization
+
+To install the localization planning skill in Claude Code:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills_export/ECC/skills/multilingual-video-localization ~/.claude/skills/multilingual-video-localization
+```
+
+Use it to prepare localization briefs, terminology sheets, subtitle and dubbing review plans, rights checks, and release QA. It does not generate or publish dubbed media. Have a qualified target-language reviewer approve each version before release.
+
 ## 3. Install one agent or slash command
 
 Agent definitions and command prompts are separate from skills.
