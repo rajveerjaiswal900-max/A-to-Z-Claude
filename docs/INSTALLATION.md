@@ -28,6 +28,15 @@ cp -R skills_export/public/frontend-design ~/.claude/skills/frontend-design
 
 Restart Claude Code after installation. Then request a task covered by the skill or refer to it by name.
 
+To install the AI spreadsheet change-control skill:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills_export/public/ai-spreadsheet-change-control ~/.claude/skills/ai-spreadsheet-change-control
+```
+
+Use it to plan and verify spreadsheet work. It does not connect to Excel or Google Sheets automatically; use only authorized files and require approval before editing an existing workbook.
+
 To install an ECC skill instead, choose one folder under `skills_export/ECC/skills/` and copy that folder into `~/.claude/skills/`.
 
 For example, install the new AI video storyboard planning skill with:
