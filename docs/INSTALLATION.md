@@ -96,8 +96,8 @@ Review the rule first. Some rules are specific to a language, framework, or deve
 Run these commands from the repository directory:
 
 ```powershell
-New-Item -ItemType Directory -Force "$HOME\\.claude\\skills" | Out-Null
-Copy-Item -Recurse ".\\skills_export\\public\\frontend-design" "$HOME\\.claude\\skills\\frontend-design"
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse ".\skills_export\public\frontend-design" "$HOME\.claude\skills\frontend-design"
 ```
 
 Some plugin folder names contain a colon (`:`), which is not supported in normal Windows folder names. Prefer compatible folders or rename a selected folder carefully before copying it.
