@@ -28,6 +28,15 @@ cp -R skills_export/public/frontend-design ~/.claude/skills/frontend-design
 
 Restart Claude Code after installation. Then request a task covered by the skill or refer to it by name.
 
+To install the AI Digital Product Passport Readiness skill:
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R skills_export/public/ai-digital-product-passport-readiness ~/.claude/skills/ai-digital-product-passport-readiness
+```
+
+Use it to organize product-data evidence, map applicable DPP requirements, and plan a controlled readiness assessment. It does not connect to the EU DPP Registry or certify legal compliance. Verify product-specific legislation and current technical guidance before implementation.
+
 To install an ECC skill instead, choose one folder under `skills_export/ECC/skills/` and copy that folder into `~/.claude/skills/`.
 
 For example, install the new AI video storyboard planning skill with:
@@ -36,7 +45,6 @@ For example, install the new AI video storyboard planning skill with:
 mkdir -p ~/.claude/skills
 cp -R skills_export/ECC/skills/ai-video-storyboard ~/.claude/skills/ai-video-storyboard
 ```
-
 
 To install the AI-assisted lesson design skill, copy its folder:
 
@@ -88,8 +96,8 @@ Review the rule first. Some rules are specific to a language, framework, or deve
 Run these commands from the repository directory:
 
 ```powershell
-New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse ".\skills_export\public\frontend-design" "$HOME\.claude\skills\frontend-design"
+New-Item -ItemType Directory -Force "$HOME\\.claude\\skills" | Out-Null
+Copy-Item -Recurse ".\\skills_export\\public\\frontend-design" "$HOME\\.claude\\skills\\frontend-design"
 ```
 
 Some plugin folder names contain a colon (`:`), which is not supported in normal Windows folder names. Prefer compatible folders or rename a selected folder carefully before copying it.
