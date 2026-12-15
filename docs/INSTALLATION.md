@@ -56,7 +56,7 @@ cp -R skills_export/ECC/skills/ai-search-performance-analysis ~/.claude/skills/a
 
 Use it with report exports you are authorized to access. It does not connect to Search Console or Bing automatically, and it must not invent missing metrics.
 
-## 3. Install one agent or slash command
+## MCP Apps interface engineering skill\n\nTo install the public MCP Apps interface engineering workflow in Claude Code:\n\n```bash\nmkdir -p ~/.claude/skills\ncp -R skills_export/public/mcp-app-interface-engineering ~/.claude/skills/mcp-app-interface-engineering\n```\n\nThis installs guidance only. It does not install an MCP server, SDK, or grant MCP Apps support in a host. Verify the target host's current extension support and follow the skill's compatibility and sandbox checklist.\n\n## 3. Install one agent or slash command
 
 Agent definitions and command prompts are separate from skills.
 
